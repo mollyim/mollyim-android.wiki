@@ -1,4 +1,4 @@
-# Reproducible Molly releases
+# Reproducing identical binary APK
 
 This page contains instructions for verifying that Molly's source code is exactly the same as the code that is used to build the APK distributed on the website.
 
