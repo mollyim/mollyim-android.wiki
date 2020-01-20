@@ -2,7 +2,7 @@
 
 This page contains instructions for verifying that Molly's source code is exactly the same as the code that is used to build the APK distributed on the website.
 
-The [Reproducible Builds project](https://reproducible-builds.org/) has more information about this general topic.
+The [reproducible-builds.org](https://reproducible-builds.org/) project has more information about this general topic.
 
 ## Prerequisites
 
