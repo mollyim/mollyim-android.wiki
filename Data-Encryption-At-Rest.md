@@ -2,13 +2,13 @@
 
 ## Database
 
-Signal database (including contact list, message history and scheduled jobs) is stored encrypted with AES 256-bits keys randomly generated the first time the app is run. The database is implemented as a SQLCipher database, stored on the file system.
+Signal database (including contact list, message history and scheduled jobs) is stored encrypted with AES 256-bit keys randomly generated the first time the app is run. The database is implemented as a SQLCipher database, stored on the file system.
 
 The database key is wrapped with the device's KeyStore and stored in the Shared Preferences. If the KeyStore is unavailable as in Android 5.1 and previous, the key is written unencrypted to the Shared Preferences.
 
 In Signal, Shared Preferences are plaintext XML files to store key-values on the file system.
 
-However, Molly protects the Shared Preferences with the user's passphrase, providing full encryption of data at rest, regardless of the Android FDE.
+However, Molly protects the Shared Preferences with the user's passphrase, providing full encryption of data at rest regardless of the way Android may or may not be encrypting its own storage.
 
 ## Shared Preferences
 
