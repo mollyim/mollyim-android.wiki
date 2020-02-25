@@ -44,4 +44,4 @@ docker-compose down
 
 If you get `APKs match`, you have **successfully verified** that the official release matches with your own self-built version of Molly. Congratulations! 🎉
 
-If you get `APKs don't match`, please [report the issue](https://github.com/mollyim/mollyim-android/issues). Most likely, the [software installed in the GitHub-hosted  runners](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/software-installed-on-github-hosted-runners) have been updated, and the SDK or NDK defined in the Dockerfile no longer matches.
+If you get `APKs don't match`, please [report the issue](https://github.com/mollyim/mollyim-android/issues). Most likely, the [software installed in the GitHub-hosted  runners](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/software-installed-on-github-hosted-runners) have been updated, and the SDK defined in the Dockerfile no longer matches.
