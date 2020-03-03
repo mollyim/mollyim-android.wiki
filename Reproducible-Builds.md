@@ -18,9 +18,6 @@ You can compile you own version of Molly inside a Docker container and compare t
 # Set the release version you want to check
 export VERSION=v4.52.4-1rc4
 
-# Download the official APK
-wget https://github.com/mollyim/mollyim-android/releases/download/$VERSION/Molly-production-release-$VERSION.apk
-
 # Clone the source code repository
 git clone https://github.com/mollyim/mollyim-android.git && cd mollyim-android
 
@@ -33,10 +30,13 @@ mkdir -p reproducible-build
 # Build the APK using the Docker environment
 docker-compose up --build
 
+# Download the official APK
+wget https://github.com/mollyim/mollyim-android/releases/download/$VERSION/Molly-production-release-$VERSION.apk
+
 # Run the diff script to compare the APKs
 python apkdiff/apkdiff.py \
-    reproducible-build/outputs/apk/production/release/Molly-production-release-unsigned-$VERSION.apk \
-    ../Molly-production-release-$VERSION.apk
+  Molly-production-release-$VERSION.apk \
+  reproducible-build/outputs/apk/production/release/Molly-production-release-unsigned-$VERSION.apk
 
 # Clean up the Docker environment
 docker-compose down
