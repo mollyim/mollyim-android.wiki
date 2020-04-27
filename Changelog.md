@@ -1,0 +1,76 @@
+# Changelog
+
+All notable changes to Signal will be documented in this file.
+
+<!-- ## Types of changes
+- Added: for new features
+- Changed: for changes in existing functionality
+- Deprecated: for soon-to-be removed features
+- Removed: for now removed features
+- Fixed: for any bug fixes
+- Merged: for code merged from upstream -->
+
+## [v4.58.5-2]
+
+- Changed: OLED friendly dark theme ([#3])
+- Changed: allow instant lock instead of a minimum of 5 secs
+- Fixed: passphrase circular progressbar is not always accurate ([4786af6])
+
+## [v4.58.5-1]
+
+- Changed: auto-lock is not triggered due to app inactivity anymore, but if you go a certain time without unlocking your phone
+- Removed: flipper build type
+- Fixed: incoming calls reset the inactivity timer ([dd8014e])
+- Merged: Signal v4.58.5
+
+## [v4.56.4-1]
+
+- Added: option to not show v2 PIN reminders ([#5])
+- Removed: MMS configs
+- Merged: Signal v4.56.4
+
+## [v4.55.8-2]
+
+- Fixed: megaphones not displayed after unlocking
+
+## [v4.55.8-1]
+
+- Added: passphrase lock
+- Added: passphrase strength estimator library
+- Added: argon2 benchmark function
+- Added: encrypted shared preferences
+- Added: associated data to MasterCipher encryption
+- Added: RAM wipe service to clear sensitive data on lock
+- Added: early redact log messages
+- Added: option in advanced preferences to disable logs
+- Added: gradle build scan plugin
+- Changed: app renamed to Molly
+- Changed: purple color palette
+- Changed: local storage encryption upgraded to 256-bits
+- Changed: hidden notifications, screen security, and incognito keyboard enabled by default
+- Changed: apkdiff tool to support multiple signature files
+- Changed: shrink resources on release build
+- Changed: use flavor dimension for staging build
+- Removed: SMS/MMS integration
+- Removed: Intel x86 32-bit support
+- Removed: Google Play flavor
+- Removed: Google Play app rating prompt
+- Removed: build expiration age check
+- Removed: automatic APK updates
+- Removed: deprecated classic encryption and legacy code
+- Fixed: race condition at KeyStore creation ([9019a2e])
+- Fixed: fix lock alarm in low-power idle mode ([7e0954d])
+- Merged: Signal v4.55.8
+
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.58.5-2...HEAD
+[v4.58.5-2]: https://github.com/mollyim/mollyim-android/compare/v4.58.5-1...v4.58.5-2
+[v4.58.5-1]: https://github.com/mollyim/mollyim-android/compare/v4.56.4-1...v4.58.5-1
+[v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
+[v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
+[v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#5]: https://github.com/mollyim/mollyim-android/pull/5
+[#3]: https://github.com/mollyim/mollyim-android/pull/3
+[dd8014e]: https://github.com/mollyim/mollyim-android/commit/dd8014e7495fc94265058f81f99c4fc6d1447402
+[9019a2e]: https://github.com/mollyim/mollyim-android/commit/9019a2e931779b06a241768836ce11031bd043de
+[7e0954d]: https://github.com/mollyim/mollyim-android/commit/7e0954d967c4210ae002bc0bbec83717a0ad8607
+[4786af6]: https://github.com/mollyim/mollyim-android/commit/4786af6b6e8582ee0b7075aeefa49a017a296843
