@@ -16,7 +16,7 @@ You can compile you own version of Molly inside a Docker container and compare t
 
 ```shell
 # Set the release version you want to check
-export VERSION=v4.52.4-1rc4
+export VERSION=v4.58.5-2
 
 # Clone the source code repository
 git clone https://github.com/mollyim/mollyim-android.git && cd mollyim-android
