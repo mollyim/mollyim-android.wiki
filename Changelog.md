@@ -10,6 +10,10 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v4.59.9-1]
+
+- Merged: Signal v4.59.9
+
 ## [v4.58.5-2]
 
 - Changed: OLED friendly dark theme ([#3])
@@ -62,7 +66,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.58.5-2...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.59.9-1...HEAD
+[v4.59.9-1]: https://github.com/mollyim/mollyim-android/compare/v4.58.5-2...v4.59.9-1
 [v4.58.5-2]: https://github.com/mollyim/mollyim-android/compare/v4.58.5-1...v4.58.5-2
 [v4.58.5-1]: https://github.com/mollyim/mollyim-android/compare/v4.56.4-1...v4.58.5-1
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
