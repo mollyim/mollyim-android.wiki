@@ -10,7 +10,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-[Unreleased]
+## [Unreleased]
 
 - Fixed: voice calls launched from Android's Contacts app crash Molly while locked
 
