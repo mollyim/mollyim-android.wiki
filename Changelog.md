@@ -10,7 +10,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [v4.59.11-1]
+## [v4.59.11-2]
 
 - Fixed: crash when launched from Android's Contact app while locked
 - Merged: Signal v4.59.11
@@ -75,8 +75,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.59.11-1...HEAD
-[v4.59.11-1]: https://github.com/mollyim/mollyim-android/compare/v4.59.10-1...v4.59.11-1
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.59.11-2...HEAD
+[v4.59.11-2]: https://github.com/mollyim/mollyim-android/compare/v4.59.10-1...v4.59.11-2
 [v4.59.10-1]: https://github.com/mollyim/mollyim-android/compare/v4.59.9-1...v4.59.10-1
 [v4.59.9-1]: https://github.com/mollyim/mollyim-android/compare/v4.58.5-2...v4.59.9-1
 [v4.58.5-2]: https://github.com/mollyim/mollyim-android/compare/v4.58.5-1...v4.58.5-2
