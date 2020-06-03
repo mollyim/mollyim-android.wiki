@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [Unreleased]
+
+- Changed: PIN input is not required to disable PIN reminders
+- Merged: Signal v4.60.9
+
 ## [v4.59.11-2]
 
 - Fixed: crash when launched from Android's Contact app while locked
