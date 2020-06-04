@@ -13,7 +13,7 @@ All notable changes to Signal will be documented in this file.
 ## [Unreleased]
 
 - Changed: PIN input is not required to disable PIN reminders
-- Merged: Signal v4.60.9
+- Merged: Signal v4.61.6
 
 ## [v4.59.11-2]
 
