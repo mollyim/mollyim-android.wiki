@@ -10,6 +10,10 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v4.62.4-1]
+
+- Merged: Signal v4.62.4
+
 ## [v4.61.6-1]
 
 - Changed: PIN input is not required to disable PIN reminders
@@ -80,7 +84,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.61.6-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.62.4-1...HEAD
+[v4.62.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.61.6-1...v4.62.4-1
 [v4.61.6-1]: https://github.com/mollyim/mollyim-android/compare/v4.59.11-2...v4.61.6-1
 [v4.59.11-2]: https://github.com/mollyim/mollyim-android/compare/v4.59.10-1...v4.59.11-2
 [v4.59.10-1]: https://github.com/mollyim/mollyim-android/compare/v4.59.9-1...v4.59.10-1
