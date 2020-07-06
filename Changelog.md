@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [Unreleased]
+
+- Fixed: Require passphrase to open conversation shortcuts
+- Merged: Signal v4.65.2
+
 ## [v4.62.4-1]
 
 - Merged: Signal v4.62.4
