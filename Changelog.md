@@ -12,7 +12,7 @@ All notable changes to Signal will be documented in this file.
 
 ## [Unreleased]
 
-- Fixed: Require passphrase to open conversation shortcuts
+- Fixed: require passphrase to open conversation shortcuts
 - Merged: Signal v4.65.2
 
 ## [v4.62.4-1]
