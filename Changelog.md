@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v4.68.3-1]
+
+- Added: progress bar to clearing memory notification
+- Merged: Signal v4.68.3
+
 ## [v4.65.2-1]
 
 - Fixed: require passphrase to open conversation shortcuts
@@ -89,7 +94,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.65.2-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.68.3-1...HEAD
+[v4.68.3-1]: https://github.com/mollyim/mollyim-android/compare/v4.65.2-1...v4.68.3-1
 [v4.65.2-1]: https://github.com/mollyim/mollyim-android/compare/v4.62.4-1...v4.65.2-1
 [v4.62.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.61.6-1...v4.62.4-1
 [v4.61.6-1]: https://github.com/mollyim/mollyim-android/compare/v4.59.11-2...v4.61.6-1
