@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v4.73.4-1]
+
+- Added: call notifications disappear together with expiring messages ([b2955d6])
+- Merged: Signal v4.73.4
+
 ## [v4.72.6-1]
 
 - Added: FOSS build flavor
@@ -105,7 +110,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.72.6-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.73.4-1...HEAD
+[v4.73.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.72.6-1...v4.73.4-1
 [v4.72.6-1]: https://github.com/mollyim/mollyim-android/compare/v4.70.5-1...v4.72.6-1
 [v4.70.5-1]: https://github.com/mollyim/mollyim-android/compare/v4.68.3-1...v4.70.5-1
 [v4.68.3-1]: https://github.com/mollyim/mollyim-android/compare/v4.65.2-1...v4.68.3-1
@@ -122,6 +128,7 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [#5]: https://github.com/mollyim/mollyim-android/pull/5
 [#3]: https://github.com/mollyim/mollyim-android/pull/3
+[b2955d6]: https://github.com/mollyim/mollyim-android/commit/b2955d66e6a41e418dfdda5328600da39d417e64
 [dd8014e]: https://github.com/mollyim/mollyim-android/commit/dd8014e7495fc94265058f81f99c4fc6d1447402
 [9019a2e]: https://github.com/mollyim/mollyim-android/commit/9019a2e931779b06a241768836ce11031bd043de
 [7e0954d]: https://github.com/mollyim/mollyim-android/commit/7e0954d967c4210ae002bc0bbec83717a0ad8607
