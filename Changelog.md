@@ -12,7 +12,7 @@ All notable changes to Signal will be documented in this file.
 
 ## [v4.78.5-1]
 
-- Fixed: input panel is not displayed when contact is not registered
+- Fixed: input panel is properly hidden when contact is not registered
 - Merged: Signal v4.78.5
 
 ## [v4.73.4-1]
