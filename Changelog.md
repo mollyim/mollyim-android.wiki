@@ -10,6 +10,12 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [Unreleased]
+
+- Added: contact deletion feature
+- Added: button for switching location picker layer to road, satellite, or terrain ([#17])
+- Merged: Signal v4.79.3
+
 ## [v4.78.5-1]
 
 - Fixed: input panel is properly hidden when contact is not registered
