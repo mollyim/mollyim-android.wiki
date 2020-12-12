@@ -13,7 +13,7 @@ All notable changes to Signal will be documented in this file.
 ## [v4.79.3-1]
 
 - Added: delete option in the contact settings
-- Added: buttons for switching location picker layer to road, satellite, or terrain ([#17])
+- Added: buttons for switching layer to road, satellite, or terrain, in the location picker ([#17])
 - Merged: Signal v4.79.3
 
 ## [v4.78.5-1]
