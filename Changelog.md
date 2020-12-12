@@ -10,10 +10,10 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [Unreleased]
+## [v4.79.3-1]
 
-- Added: contact deletion feature
-- Added: button for switching location picker layer to road, satellite, or terrain ([#17])
+- Added: delete option in the contact settings
+- Added: buttons for switching location picker layer to road, satellite, or terrain ([#17])
 - Merged: Signal v4.79.3
 
 ## [v4.78.5-1]
@@ -121,7 +121,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.78.5-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v4.79.3-1...HEAD
+[v4.79.3-1]: https://github.com/mollyim/mollyim-android/compare/v4.78.5-1...v4.79.3-1
 [v4.78.5-1]: https://github.com/mollyim/mollyim-android/compare/v4.73.4-1...v4.78.5-1
 [v4.73.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.72.6-1...v4.73.4-1
 [v4.72.6-1]: https://github.com/mollyim/mollyim-android/compare/v4.70.5-1...v4.72.6-1
