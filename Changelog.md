@@ -138,6 +138,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#17]: https://github.com/mollyim/mollyim-android/pull/17
 [#5]: https://github.com/mollyim/mollyim-android/pull/5
 [#3]: https://github.com/mollyim/mollyim-android/pull/3
 [b2955d6]: https://github.com/mollyim/mollyim-android/commit/b2955d66e6a41e418dfdda5328600da39d417e64
