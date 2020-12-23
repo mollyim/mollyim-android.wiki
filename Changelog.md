@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.0.8-2]
+
+- Fixed: received and missed calls are incorrectly logged as outgoing calls in chat
+- Fixed: crash in libfakegms when attaching regular (no media) files
+
 ## [v5.0.8-1]
 
 - Merged: Signal v5.0.8
@@ -125,7 +130,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.0.8-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.0.8-2...HEAD
+[v5.0.8-2]: https://github.com/mollyim/mollyim-android/compare/v5.0.8-1...v5.0.8-2
 [v5.0.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.79.3-1...v5.0.8-1
 [v4.79.3-1]: https://github.com/mollyim/mollyim-android/compare/v4.78.5-1...v4.79.3-1
 [v4.78.5-1]: https://github.com/mollyim/mollyim-android/compare/v4.73.4-1...v4.78.5-1
