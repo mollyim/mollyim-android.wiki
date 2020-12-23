@@ -13,7 +13,7 @@ All notable changes to Signal will be documented in this file.
 ## [v5.0.8-2]
 
 - Fixed: received and missed calls are incorrectly logged as outgoing calls in chat
-- Fixed: crash in libfakegms when attaching regular (no media) files
+- Fixed: crash in libfakegms when attaching files
 
 ## [v5.0.8-1]
 
