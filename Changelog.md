@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [Unreleased]
+
+- Add: Orbot and SOCKS5 proxy support
+- Add: use StrongBox for KeyStore when available (to migrate to StrongBox from previous releases, do a password change)
+
 ## [v5.0.8-2]
 
 - Fixed: received and missed calls are incorrectly logged as outgoing calls in chat
