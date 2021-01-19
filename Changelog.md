@@ -10,10 +10,12 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [Unreleased]
+## [v5.1.9-1]
 
-- Add: Orbot and SOCKS5 proxy support
-- Add: use StrongBox for KeyStore when available (to migrate to StrongBox from previous releases, do a password change)
+- Added: support for SOCKS5 proxy
+- Added: use StrongBox for KeyStore when available
+- Fixed: crash at lock for devices without Bluetooth
+- Merged: Signal v5.1.9
 
 ## [v5.0.8-2]
 
@@ -135,7 +137,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.0.8-2...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.1.9-1...HEAD
+[v5.1.9-1]: https://github.com/mollyim/mollyim-android/compare/v5.0.8-2...v5.1.9-1
 [v5.0.8-2]: https://github.com/mollyim/mollyim-android/compare/v5.0.8-1...v5.0.8-2
 [v5.0.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.79.3-1...v5.0.8-1
 [v4.79.3-1]: https://github.com/mollyim/mollyim-android/compare/v4.78.5-1...v4.79.3-1
@@ -155,6 +158,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#12]: https://github.com/mollyim/mollyim-android/issues/12
 [#17]: https://github.com/mollyim/mollyim-android/pull/17
 [#5]: https://github.com/mollyim/mollyim-android/pull/5
 [#3]: https://github.com/mollyim/mollyim-android/pull/3
