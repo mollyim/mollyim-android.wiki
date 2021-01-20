@@ -14,6 +14,7 @@ All notable changes to Signal will be documented in this file.
 
 - Added: support for SOCKS5 proxy ([#12])
 - Added: use StrongBox for KeyStore when available
+- Removed: perf build type
 - Fixed: crash at lock for devices without Bluetooth
 - Merged: Signal v5.1.9
 
@@ -35,6 +36,7 @@ All notable changes to Signal will be documented in this file.
 ## [v4.78.5-1]
 
 - Fixed: input panel is properly hidden when contact is not registered
+- Removed: internal trace methods
 - Merged: Signal v4.78.5
 
 ## [v4.73.4-1]
