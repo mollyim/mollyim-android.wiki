@@ -12,7 +12,7 @@ All notable changes to Signal will be documented in this file.
 
 ## [v5.1.9-1]
 
-- Added: support for SOCKS5 proxy
+- Added: support for SOCKS5 proxy ([#12])
 - Added: use StrongBox for KeyStore when available
 - Fixed: crash at lock for devices without Bluetooth
 - Merged: Signal v5.1.9
