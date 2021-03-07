@@ -10,6 +10,12 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.4.12-1]
+
+- Added: automatically check for new releases ([#19])
+- Removed: unnecessary Android permissions ([#35])
+- Merged: Signal v5.4.12
+
 ## [v5.3.12-1]
 
 - Added: Orbot integration ([#12])
@@ -148,7 +154,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.3.12-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.4.12-1...HEAD
+[v5.4.12-1]: https://github.com/mollyim/mollyim-android/compare/v5.3.12-1...v5.4.12-1
 [v5.3.12-1]: https://github.com/mollyim/mollyim-android/compare/v5.2.3-1...v5.3.12-1
 [v5.2.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.1.9-1...v5.2.3-1
 [v5.1.9-1]: https://github.com/mollyim/mollyim-android/compare/v5.0.8-2...v5.1.9-1
@@ -171,6 +178,8 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#35]: https://github.com/mollyim/mollyim-android/issues/35
+[#19]: https://github.com/mollyim/mollyim-android/issues/19
 [#12]: https://github.com/mollyim/mollyim-android/issues/12
 [#17]: https://github.com/mollyim/mollyim-android/pull/17
 [#5]: https://github.com/mollyim/mollyim-android/pull/5
