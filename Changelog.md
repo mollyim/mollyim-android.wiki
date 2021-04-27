@@ -14,6 +14,7 @@ All notable changes to Signal will be documented in this file.
 
 - Added: option to block unknown senders
 - Added: option for check connectivity in network preferences
+- Added: alert indicator when the connection via proxy/orbot is down
 - Changed: links to donate to Molly
 - Changed: hide the wipe progress in Android lock screen
 - Changed: publish staging builds only as pre-releases
