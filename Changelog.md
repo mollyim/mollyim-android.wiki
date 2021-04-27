@@ -10,11 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [Unreleased]
+## [v5.8.10-1]
 
 - Added: option to block unknown senders
 - Added: option for check connectivity in network preferences
-- Added: alert indicator when the connection via proxy/orbot is down
+- Added: alert indicator when proxy/orbot is down
 - Changed: links to donate to Molly
 - Changed: hide the wipe progress in Android lock screen
 - Changed: publish staging builds only as pre-releases
@@ -178,7 +178,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.6.4-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.8.10-1...HEAD
+[v5.8.10-1]: https://github.com/mollyim/mollyim-android/compare/v5.6.4-1...v5.8.10-1
 [v5.6.4-1]: https://github.com/mollyim/mollyim-android/compare/v5.4.12-1...v5.6.4-1
 [v5.4.12-1]: https://github.com/mollyim/mollyim-android/compare/v5.3.12-1...v5.4.12-1
 [v5.3.12-1]: https://github.com/mollyim/mollyim-android/compare/v5.2.3-1...v5.3.12-1
