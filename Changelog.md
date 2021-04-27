@@ -10,9 +10,25 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [Unreleased]
+
+- Added: option to block unknown senders
+- Added: option for check connectivity in network preferences
+- Changed: links to donate to Molly
+- Changed: hide the wipe progress in Android lock screen
+- Changed: publish staging builds only as pre-releases
+- Removed: Signal TLS proxies support
+- Fixed: debuglog submissions
+- Fixed: keep the device awake while wiping the RAM
+- Fixed: show keyboard at passphrase input at startup
+- Fixed: preferences import from/to Signal backups
+- Fixed: commit passphrase change atomically
+- Merged: Signal v5.8.10
+
 ## [v5.6.4-1]
 
 - Changed: avoid app auto-lock while device transfer is running
+- Deprecated: Signal TLS proxies support
 - Removed: SMS card from on-boarding megaphones
 - Fixed: timer color in call logs
 - Merged: Signal v5.6.4
