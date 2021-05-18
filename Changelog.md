@@ -18,6 +18,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: logging and apk-updater state when backup is restored
 - Fixed: double-checked locking in SignalStore
 - Fixed: potential DNS leak with link previews
+- Merged: Signal v5.10.8
 
 ## [v5.8.10-1]
 
