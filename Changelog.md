@@ -10,6 +10,15 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [Unreleased]
+
+- Added: new onboarding megaphone to enable the apk updater
+- Changed: allow updates to run over mobile networks
+- Changed: donate megaphone for Molly
+- Fixed: logging and apk-updater state when backup is restored
+- Fixed: double-checked locking in SignalStore
+- Fixed: potential DNS leak with link previews
+
 ## [v5.8.10-1]
 
 - Added: option to block unknown senders
