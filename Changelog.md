@@ -10,9 +10,9 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [Unreleased]
+## [v5.10.8-1]
 
-- Added: new onboarding megaphone to enable the apk updater
+- Added: onboard megaphone to enable the apk updater
 - Changed: allow updates to run over mobile networks
 - Changed: donate megaphone for Molly
 - Fixed: logging and apk-updater state when backup is restored
@@ -189,6 +189,7 @@ All notable changes to Signal will be documented in this file.
 - Merged: Signal v4.55.8
 
 [Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.8.10-1...HEAD
+[v5.10.8-1]: https://github.com/mollyim/mollyim-android/compare/v5.8.10-1...v5.10.8-1
 [v5.8.10-1]: https://github.com/mollyim/mollyim-android/compare/v5.6.4-1...v5.8.10-1
 [v5.6.4-1]: https://github.com/mollyim/mollyim-android/compare/v5.4.12-1...v5.6.4-1
 [v5.4.12-1]: https://github.com/mollyim/mollyim-android/compare/v5.3.12-1...v5.4.12-1
