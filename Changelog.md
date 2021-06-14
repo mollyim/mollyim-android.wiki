@@ -10,6 +10,12 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [Unreleased]
+
+- Changed: refactored app settings
+- Fixed: disappearing call logs for group calls
+- Merged: Signal v5.14.3
+
 ## [v5.10.8-1]
 
 - Added: onboard megaphone to enable the apk updater
