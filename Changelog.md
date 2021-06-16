@@ -10,7 +10,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [Unreleased]
+## [v5.14.3-1]
 
 - Changed: refactored app settings
 - Fixed: disappearing call logs for group calls
@@ -194,7 +194,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.8.10-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.14.3-1...HEAD
+[v5.14.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.8.10-1...v5.14.3-1
 [v5.10.8-1]: https://github.com/mollyim/mollyim-android/compare/v5.8.10-1...v5.10.8-1
 [v5.8.10-1]: https://github.com/mollyim/mollyim-android/compare/v5.6.4-1...v5.8.10-1
 [v5.6.4-1]: https://github.com/mollyim/mollyim-android/compare/v5.4.12-1...v5.6.4-1
