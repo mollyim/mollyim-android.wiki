@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.14.5-1]
+
+- Added: weekly schedule and retain setting for backups ([#34])
+- Merged: Signal v5.14.5
+
 ## [v5.14.3-1]
 
 - Changed: refactored app settings
@@ -194,7 +199,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.14.3-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.14.5-1...HEAD
+[v5.14.5-1]: https://github.com/mollyim/mollyim-android/compare/v5.14.3-1...v5.14.5-1
 [v5.14.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.8.10-1...v5.14.3-1
 [v5.10.8-1]: https://github.com/mollyim/mollyim-android/compare/v5.8.10-1...v5.10.8-1
 [v5.8.10-1]: https://github.com/mollyim/mollyim-android/compare/v5.6.4-1...v5.8.10-1
@@ -222,6 +228,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#34]: https://github.com/mollyim/mollyim-android/issues/34
 [#35]: https://github.com/mollyim/mollyim-android/issues/35
 [#19]: https://github.com/mollyim/mollyim-android/issues/19
 [#12]: https://github.com/mollyim/mollyim-android/issues/12
