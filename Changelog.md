@@ -17,7 +17,7 @@ All notable changes to Signal will be documented in this file.
 - Deprecated: payments with MobileCoin
 - Fixed: unlock icon being displaying for secure messages
 - Fixed: do not disable SQLCipher internal memory wiping
-- Fixed: wipe notification message ([#57])
+- Fixed: typo in wipe notification message ([#57])
 - Merged: Signal v5.16.3
 
 ## [v5.14.5-1]
