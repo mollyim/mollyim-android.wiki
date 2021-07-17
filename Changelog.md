@@ -10,6 +10,16 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [Unreleased]
+
+- Changed: new Molly logo
+- Changed: WebSocket notification message ([#59])
+- Deprecated: payments with MobileCoin
+- Fixed: unlock icon being displaying for secure messages
+- Fixed: do not disable SQLCipher internal memory wiping
+- Fixed: wipe notification message ([#57])
+- Merged: Signal v5.16.3
+
 ## [v5.14.5-1]
 
 - Added: weekly schedule and retain setting for backups ([#34])
@@ -232,6 +242,8 @@ All notable changes to Signal will be documented in this file.
 [#35]: https://github.com/mollyim/mollyim-android/issues/35
 [#19]: https://github.com/mollyim/mollyim-android/issues/19
 [#12]: https://github.com/mollyim/mollyim-android/issues/12
+[#59]: https://github.com/mollyim/mollyim-android/pull/59
+[#57]: https://github.com/mollyim/mollyim-android/pull/57
 [#17]: https://github.com/mollyim/mollyim-android/pull/17
 [#5]: https://github.com/mollyim/mollyim-android/pull/5
 [#3]: https://github.com/mollyim/mollyim-android/pull/3
