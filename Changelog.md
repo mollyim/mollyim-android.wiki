@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.16.3-2]
+
+- Fixed: fatal crash due to missing notifications icons in API < 24
+- Fixed: broken app icon in fdroid
+
 ## [v5.16.3-1]
 
 - Changed: new Molly logo
@@ -209,7 +214,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.16.3-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.16.3-2...HEAD
+[v5.16.3-2]: https://github.com/mollyim/mollyim-android/compare/v5.16.3-1...v5.16.3-2
 [v5.16.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.14.5-1...v5.16.3-1
 [v5.14.5-1]: https://github.com/mollyim/mollyim-android/compare/v5.14.3-1...v5.14.5-1
 [v5.14.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.8.10-1...v5.14.3-1
