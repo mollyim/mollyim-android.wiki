@@ -10,6 +10,13 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.19.4-1]
+
+- Added: link to molly website in help screen
+- Changed: upload debuglogs as plain text
+- Fixed: do not prompt for the PIN to disable PIN reminders
+- Merged: Signal v5.19.4
+
 ## [v5.16.3-2]
 
 - Fixed: fatal crash due to missing notifications icons in API < 24
