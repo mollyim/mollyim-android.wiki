@@ -27,7 +27,6 @@ All notable changes to Signal will be documented in this file.
 - Changed: new Molly logo
 - Changed: WebSocket notification message ([#59])
 - Deprecated: payments with MobileCoin
-- Fixed: unlock icon being displaying for secure messages
 - Fixed: do not disable SQLCipher internal memory wiping
 - Fixed: typo in wipe notification message ([#57])
 - Merged: Signal v5.16.3
