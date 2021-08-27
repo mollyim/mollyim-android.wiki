@@ -13,8 +13,8 @@ All notable changes to Signal will be documented in this file.
 ## [v5.21.6-1]
 
 - Added: link devices manually without QR code ([#46])
-- Fixed: open lock displayed while sending messages ([#63])
-- Fixed: workaround for SQLCipher madvise crash in GrapheneOS
+- Fixed: open lock displayed when sending messages ([#63])
+- Deprecated: SQLCipher broken memory protection to prevent madvise crash on GrapheneOS ([signalapp/Signal-Android#11569])
 - Merged: Signal v5.21.6
 
 ## [v5.19.4-1]
@@ -260,6 +260,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[signalapp/Signal-Android#11569]: https://github.com/signalapp/Signal-Android/issues/11569
 [#63]: https://github.com/mollyim/mollyim-android/issues/63
 [#46]: https://github.com/mollyim/mollyim-android/issues/46
 [#34]: https://github.com/mollyim/mollyim-android/issues/34
