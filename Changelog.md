@@ -10,6 +10,13 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.21.6-1]
+
+- Added: link devices manually without QR code ([#46])
+- Fixed: open lock displayed while sending messages ([#63])
+- Fixed: workaround for SQLCipher madvise crash in GrapheneOS
+- Merged: Signal v5.21.6
+
 ## [v5.19.4-1]
 
 - Added: link to molly website in help screen
@@ -220,7 +227,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.19.4-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.21.6-1...HEAD
+[v5.21.6-1]: https://github.com/mollyim/mollyim-android/compare/v5.19.4-1...v5.21.6-1
 [v5.19.4-1]: https://github.com/mollyim/mollyim-android/compare/v5.16.3-2...v5.19.4-1
 [v5.16.3-2]: https://github.com/mollyim/mollyim-android/compare/v5.16.3-1...v5.16.3-2
 [v5.16.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.14.5-1...v5.16.3-1
@@ -252,6 +260,8 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#63]: https://github.com/mollyim/mollyim-android/issues/63
+[#46]: https://github.com/mollyim/mollyim-android/issues/46
 [#34]: https://github.com/mollyim/mollyim-android/issues/34
 [#35]: https://github.com/mollyim/mollyim-android/issues/35
 [#19]: https://github.com/mollyim/mollyim-android/issues/19
