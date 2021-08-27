@@ -14,7 +14,7 @@ All notable changes to Signal will be documented in this file.
 
 - Added: link devices manually without QR code ([#46])
 - Fixed: open lock displayed when sending messages ([#63])
-- Deprecated: SQLCipher broken memory protection to prevent madvise crash on GrapheneOS ([signalapp/Signal-Android#11569])
+- Deprecated: SQLCipher broken memory protection ([signalapp/Signal-Android#11569])
 - Merged: Signal v5.21.6
 
 ## [v5.19.4-1]
