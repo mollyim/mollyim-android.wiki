@@ -10,6 +10,10 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.21.6-2]
+
+- Fixed: instant crash in database passphrase dialog prompt
+
 ## [v5.21.6-1]
 
 - Added: link devices manually without QR code ([#46])
