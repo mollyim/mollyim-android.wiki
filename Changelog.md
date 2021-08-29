@@ -231,7 +231,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.21.6-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.21.6-2...HEAD
+[v5.21.6-2]: https://github.com/mollyim/mollyim-android/compare/v5.21.6-1...v5.21.6-2
 [v5.21.6-1]: https://github.com/mollyim/mollyim-android/compare/v5.19.4-1...v5.21.6-1
 [v5.19.4-1]: https://github.com/mollyim/mollyim-android/compare/v5.16.3-2...v5.19.4-1
 [v5.16.3-2]: https://github.com/mollyim/mollyim-android/compare/v5.16.3-1...v5.16.3-2
