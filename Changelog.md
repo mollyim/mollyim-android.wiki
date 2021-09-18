@@ -13,7 +13,7 @@ All notable changes to Signal will be documented in this file.
 ## [v5.23.7-1]
 
 - Added: support for Monero payment URI ([#70])
-- Fixed: automatic chat color for indigo background
+- Fixed: automatic chat color for indigo background ([#69])
 - Merged: Signal v5.23.7
 
 ## [v5.21.6-2]
@@ -274,6 +274,7 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [signalapp/Signal-Android#11569]: https://github.com/signalapp/Signal-Android/issues/11569
 [#70]: https://github.com/mollyim/mollyim-android/issues/70
+[#69]: https://github.com/mollyim/mollyim-android/issues/69
 [#63]: https://github.com/mollyim/mollyim-android/issues/63
 [#46]: https://github.com/mollyim/mollyim-android/issues/46
 [#34]: https://github.com/mollyim/mollyim-android/issues/34
