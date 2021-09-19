@@ -12,7 +12,7 @@ However, Molly protects the Shared Preferences with the user's passphrase, provi
 
 ## Shared Preferences
 
-Molly encrypts preferences value using AES-256 CBC mode. The preference name and the encrypted value are hashes together with HMAC-SHA256, and stored together with the encrypted value, providing authenticated encryption for the preferences.
+Molly encrypts preferences value using AES-256 CBC mode. The preference name and the encrypted value are hashed together with HMAC-SHA256, and stored together with the encrypted value, providing authenticated encryption for the preferences.
 
 The Shared Preferences encryption key is protected with the passphrase set in Molly, run through Argon2id (KDF) with a random salt. The CPU and memory cost parameters of the KDF algorithm are calibrated so that one attempt takes approximately 3 seconds. The passphrase is wiped from memory after hashing it. 
 
