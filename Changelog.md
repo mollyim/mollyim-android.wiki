@@ -10,6 +10,17 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.24.17-1]
+
+- Added: prompt to confirm debug log deletion
+- Changed: defer network requests until the registration start
+- Removed: donations module and avatar badges
+- Fixed: truncated text in bubbles with "Learn More" action
+- Fixed: race condition blocking main thread on first app launch
+- Fixed: vacuum log database after deleting logs
+- Fixed: logo in account-transfer screen
+- Merged: Signal v5.24.17
+
 ## [v5.23.8-1]
 
 - Added: support for Monero payment URI ([#70])
@@ -237,7 +248,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.23.8-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.24.17-1...HEAD
+[v5.24.17-1]: https://github.com/mollyim/mollyim-android/compare/v5.23.8-1...v5.24.17-1
 [v5.23.8-1]: https://github.com/mollyim/mollyim-android/compare/v5.21.6-2...v5.23.8-1
 [v5.21.6-2]: https://github.com/mollyim/mollyim-android/compare/v5.21.6-1...v5.21.6-2
 [v5.21.6-1]: https://github.com/mollyim/mollyim-android/compare/v5.19.4-1...v5.21.6-1
