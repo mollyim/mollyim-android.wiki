@@ -10,6 +10,18 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.29.6-1]
+
+- Added: alpha and beta releases
+- Changed: improve battery optimization reminder in FOSS
+- Fixed: display issues in backup screen before registration
+- Fixed: linked device status in the debug log
+- Fixed: registration activity routing loop
+- Fixed: passphrase dialog now excluded from auto-fill service
+- Fixed: app freeze estimating strength of very long passphrases
+- Fixed: block-unknown to not block shared group members who are not contacts
+- Merged: Signal v5.29.6
+
 ## [v5.28.5-1]
 
 - Merged: Signal v5.28.5
@@ -256,7 +268,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.28.5-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.29.6-1...HEAD
+[v5.29.6-1]: https://github.com/mollyim/mollyim-android/compare/v5.28.5-1...v5.29.6-1
 [v5.28.5-1]: https://github.com/mollyim/mollyim-android/compare/v5.26.11-1...v5.28.5-1
 [v5.26.11-1]: https://github.com/mollyim/mollyim-android/compare/v5.24.17-1...v5.26.11-1
 [v5.24.17-1]: https://github.com/mollyim/mollyim-android/compare/v5.23.8-1...v5.24.17-1
