@@ -18,7 +18,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: linked device status in the debug log
 - Fixed: registration activity routing loop
 - Fixed: passphrase dialog now excluded from auto-fill service
-- Fixed: app freeze estimating strength of very long passphrases
+- Fixed: app freezes estimating strength of very long passphrases
 - Fixed: block-unknown to not block shared group members who are not contacts
 - Merged: Signal v5.29.6
 
