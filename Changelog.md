@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.31.6-1]
+
+- Fixed: remove stale background notification when the app restart
+- Merged: Signal v5.31.6
+
 ## [v5.29.6-1]
 
 - Added: alpha and beta releases
@@ -268,7 +273,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal v4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.29.6-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.31.6-1...HEAD
+[v5.31.6-1]: https://github.com/mollyim/mollyim-android/compare/v5.29.6-1...v5.31.6-1
 [v5.29.6-1]: https://github.com/mollyim/mollyim-android/compare/v5.28.5-1...v5.29.6-1
 [v5.28.5-1]: https://github.com/mollyim/mollyim-android/compare/v5.26.11-1...v5.28.5-1
 [v5.26.11-1]: https://github.com/mollyim/mollyim-android/compare/v5.24.17-1...v5.26.11-1
