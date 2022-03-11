@@ -18,12 +18,12 @@ All notable changes to Signal will be documented in this file.
 - Fixed: race condition on first launch initialization
 - Fixed: notification "Ready to receive messages" shown incorrectly before registration
 - Fixed: captcha crashes in devices API 21-25 with outdated WebView
-- Merged: Signal v5.32.15
+- Merged: Signal 5.32.15
 
 ## [v5.31.6-1]
 
 - Fixed: remove stale background notification when the app restart
-- Merged: Signal v5.31.6
+- Merged: Signal 5.31.6
 
 ## [v5.29.6-1]
 
@@ -35,15 +35,15 @@ All notable changes to Signal will be documented in this file.
 - Fixed: passphrase dialog now excluded from auto-fill service
 - Fixed: app freezes estimating strength of very long passphrases
 - Fixed: block-unknown to not block shared group members who are not contacts
-- Merged: Signal v5.29.6
+- Merged: Signal 5.29.6
 
 ## [v5.28.5-1]
 
-- Merged: Signal v5.28.5
+- Merged: Signal 5.28.5
 
 ## [v5.26.11-1]
 
-- Merged: Signal v5.26.11
+- Merged: Signal 5.26.11
 
 ## [v5.24.17-1]
 
@@ -54,13 +54,13 @@ All notable changes to Signal will be documented in this file.
 - Fixed: race condition blocking main thread on first app launch
 - Fixed: vacuum log database after deleting logs
 - Fixed: logo in account-transfer screen
-- Merged: Signal v5.24.17
+- Merged: Signal 5.24.17
 
 ## [v5.23.8-1]
 
 - Added: support for Monero payment URI ([#70])
 - Fixed: automatic chat color for indigo background ([#69])
-- Merged: Signal v5.23.8
+- Merged: Signal 5.23.8
 
 ## [v5.21.6-2]
 
@@ -71,14 +71,14 @@ All notable changes to Signal will be documented in this file.
 - Added: link devices manually without QR code ([#46])
 - Fixed: open lock displayed when sending messages ([#63])
 - Deprecated: SQLCipher broken memory protection ([signalapp/Signal-Android#11569])
-- Merged: Signal v5.21.6
+- Merged: Signal 5.21.6
 
 ## [v5.19.4-1]
 
 - Added: link to molly website in help screen
 - Changed: upload debuglogs as plain text
 - Fixed: do not prompt for the PIN to disable PIN reminders
-- Merged: Signal v5.19.4
+- Merged: Signal 5.19.4
 
 ## [v5.16.3-2]
 
@@ -92,18 +92,18 @@ All notable changes to Signal will be documented in this file.
 - Deprecated: payments with MobileCoin
 - Fixed: do not disable SQLCipher internal memory wiping
 - Fixed: typo in wipe notification message ([#57])
-- Merged: Signal v5.16.3
+- Merged: Signal 5.16.3
 
 ## [v5.14.5-1]
 
 - Added: weekly schedule and retain setting for backups ([#34])
-- Merged: Signal v5.14.5
+- Merged: Signal 5.14.5
 
 ## [v5.14.3-1]
 
 - Changed: refactored app settings
 - Fixed: disappearing call logs for group calls
-- Merged: Signal v5.14.3
+- Merged: Signal 5.14.3
 
 ## [v5.10.8-1]
 
@@ -113,7 +113,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: logging and apk-updater state when backup is restored
 - Fixed: double-checked locking in SignalStore
 - Fixed: potential DNS leak with link previews
-- Merged: Signal v5.10.8
+- Merged: Signal 5.10.8
 
 ## [v5.8.10-1]
 
@@ -129,7 +129,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: show keyboard at passphrase input at startup
 - Fixed: preferences import from/to Signal backups
 - Fixed: commit passphrase change atomically
-- Merged: Signal v5.8.10
+- Merged: Signal 5.8.10
 
 ## [v5.6.4-1]
 
@@ -137,22 +137,22 @@ All notable changes to Signal will be documented in this file.
 - Deprecated: Signal TLS proxies support
 - Removed: SMS card from on-boarding megaphones
 - Fixed: timer color in call logs
-- Merged: Signal v5.6.4
+- Merged: Signal 5.6.4
 
 ## [v5.4.12-1]
 
 - Added: automatically check for new releases ([#19])
 - Removed: unnecessary Android permissions ([#35])
-- Merged: Signal v5.4.12
+- Merged: Signal 5.4.12
 
 ## [v5.3.12-1]
 
 - Added: Orbot integration ([#12])
-- Merged: Signal v5.3.12
+- Merged: Signal 5.3.12
 
 ## [v5.2.3-1]
 
-- Merged: Signal v5.2.3
+- Merged: Signal 5.2.3
 
 ## [v5.1.9-1]
 
@@ -160,7 +160,7 @@ All notable changes to Signal will be documented in this file.
 - Added: use StrongBox for KeyStore when available
 - Removed: perf build type
 - Fixed: crash at lock for devices without Bluetooth
-- Merged: Signal v5.1.9
+- Merged: Signal 5.1.9
 
 ## [v5.0.8-2]
 
@@ -169,67 +169,67 @@ All notable changes to Signal will be documented in this file.
 
 ## [v5.0.8-1]
 
-- Merged: Signal v5.0.8
+- Merged: Signal 5.0.8
 
 ## [v4.79.3-1]
 
 - Added: delete option in the contact settings
 - Added: buttons for switching layer to road, satellite, or terrain, in the location picker ([#17])
-- Merged: Signal v4.79.3
+- Merged: Signal 4.79.3
 
 ## [v4.78.5-1]
 
 - Fixed: input panel is properly hidden when contact is not registered
 - Removed: internal trace methods
-- Merged: Signal v4.78.5
+- Merged: Signal 4.78.5
 
 ## [v4.73.4-1]
 
 - Added: call notifications disappear together with expiring messages ([b2955d6])
-- Merged: Signal v4.73.4
+- Merged: Signal 4.73.4
 
 ## [v4.72.6-1]
 
 - Added: FOSS build flavor
 - Changed: backup folder for staging to "Molly.staging"
-- Merged: Signal v4.72.6
+- Merged: Signal 4.72.6
 
 ## [v4.70.5-1]
 
 - Removed: SMS insights
-- Merged: Signal v4.70.5
+- Merged: Signal 4.70.5
 
 ## [v4.68.3-1]
 
 - Added: progress bar to clearing memory notification
-- Merged: Signal v4.68.3
+- Merged: Signal 4.68.3
 
 ## [v4.65.2-1]
 
 - Fixed: require passphrase to open conversation shortcuts
-- Merged: Signal v4.65.2
+- Merged: Signal 4.65.2
 
 ## [v4.62.4-1]
 
-- Merged: Signal v4.62.4
+- Merged: Signal 4.62.4
 
 ## [v4.61.6-1]
 
 - Changed: PIN input is not required to disable PIN reminders
-- Merged: Signal v4.61.6
+- Merged: Signal 4.61.6
 
 ## [v4.59.11-2]
 
 - Fixed: crash when launched from Android's Contact app while locked
-- Merged: Signal v4.59.11
+- Merged: Signal 4.59.11
 
 ## [v4.59.10-1]
 
-- Merged: Signal v4.59.10
+- Merged: Signal 4.59.10
 
 ## [v4.59.9-1]
 
-- Merged: Signal v4.59.9
+- Merged: Signal 4.59.9
 
 ## [v4.58.5-2]
 
@@ -242,13 +242,13 @@ All notable changes to Signal will be documented in this file.
 - Changed: auto-lock is not triggered due to app inactivity anymore, but if you go a certain time without unlocking your phone
 - Removed: flipper build type
 - Fixed: incoming calls reset the inactivity timer ([dd8014e])
-- Merged: Signal v4.58.5
+- Merged: Signal 4.58.5
 
 ## [v4.56.4-1]
 
 - Added: option to not show v2 PIN reminders ([#5])
 - Removed: MMS configs
-- Merged: Signal v4.56.4
+- Merged: Signal 4.56.4
 
 ## [v4.55.8-2]
 
@@ -281,7 +281,7 @@ All notable changes to Signal will be documented in this file.
 - Removed: deprecated classic encryption and legacy code
 - Fixed: race condition at KeyStore creation ([9019a2e])
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
-- Merged: Signal v4.55.8
+- Merged: Signal 4.55.8
 
 [Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.32.15-1...HEAD
 [v5.32.15-1]: https://github.com/mollyim/mollyim-android/compare/v5.31.6-1...v5.32.15-1
