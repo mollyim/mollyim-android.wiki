@@ -13,10 +13,10 @@ All notable changes to Signal will be documented in this file.
 ## [v5.32.15-1]
 
 - Added: new notification icons
-- Fixed: unexpected close on passphrase autofill by password manager
+- Fixed: unexpected close on passphrase autofill by password managers
 - Fixed: missed migration to new Signal KBS in previous release
 - Fixed: race condition on first launch initialization
-- Fixed: notification "Ready to receive messages" incorrectly shown before registration
+- Fixed: notification "Ready to receive messages" shown incorrectly before registration
 - Fixed: captcha crashes in devices API 21-25 with outdated WebView
 - Merged: Signal v5.32.15
 
