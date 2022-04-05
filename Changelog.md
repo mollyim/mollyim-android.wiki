@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.34.9-1]
+
+- Fixed: crash in FontDownloaderJob at app startup
+- Merged: Signal 5.34.9
+
 ## [v5.34.8-1]
 
 - Fixed: possible IP leak at app startup when proxy is set
@@ -290,7 +295,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.34.8-1...HEAD
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.34.9-1...HEAD
+[v5.34.9-1]: https://github.com/mollyim/mollyim-android/compare/v5.34.8-1...v5.34.9-1
 [v5.34.8-1]: https://github.com/mollyim/mollyim-android/compare/v5.32.15-1...v5.34.8-1
 [v5.32.15-1]: https://github.com/mollyim/mollyim-android/compare/v5.31.6-1...v5.32.15-1
 [v5.31.6-1]: https://github.com/mollyim/mollyim-android/compare/v5.29.6-1...v5.31.6-1
