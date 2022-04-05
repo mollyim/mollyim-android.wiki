@@ -12,7 +12,7 @@ All notable changes to Signal will be documented in this file.
 
 ## [v5.34.9-1]
 
-- Fixed: crash in FontDownloaderJob at app startup
+- Fixed: crash in FontDownloaderJob at startup
 - Merged: Signal 5.34.9
 
 ## [v5.34.8-1]
