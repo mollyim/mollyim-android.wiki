@@ -10,6 +10,13 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.36.3-1]
+
+- Added: biometric screen lock ([#104])
+- Removed: support for Android 5.0 Lollipop and below
+- Removed: shake-to-report internal functionality
+- Merged: Signal 5.36.3
+
 ## [v5.34.9-2]
 
 - Fixed: IP leak with Tor via Orbot when socks port is not yet available
@@ -299,8 +306,8 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
-[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.34.9-2...HEAD
-[v5.34.9-2]: https://github.com/mollyim/mollyim-android/compare/v5.34.9-1...v5.34.9-2
+[v5.36.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.36.3-1...HEAD
+[v5.34.9-2]: https://github.com/mollyim/mollyim-android/compare/v5.34.9-1...v5.36.3-1
 [v5.34.9-1]: https://github.com/mollyim/mollyim-android/compare/v5.34.8-1...v5.34.9-1
 [v5.34.8-1]: https://github.com/mollyim/mollyim-android/compare/v5.32.15-1...v5.34.8-1
 [v5.32.15-1]: https://github.com/mollyim/mollyim-android/compare/v5.31.6-1...v5.32.15-1
@@ -344,6 +351,7 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [signalapp/Signal-Android#11569]: https://github.com/signalapp/Signal-Android/issues/11569
+[#104]: https://github.com/mollyim/mollyim-android/pull/104
 [#70]: https://github.com/mollyim/mollyim-android/issues/70
 [#69]: https://github.com/mollyim/mollyim-android/issues/69
 [#63]: https://github.com/mollyim/mollyim-android/issues/63
