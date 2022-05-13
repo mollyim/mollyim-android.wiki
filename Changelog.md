@@ -10,12 +10,13 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [v5.36.3-1]
+## [v5.37.4-1]
 
 - Added: biometric screen lock ([#104])
 - Removed: support for Android 5.0 Lollipop and below
 - Removed: shake-to-report internal functionality
-- Merged: Signal 5.36.3
+- Fixed: input panel missing for new contacts
+- Merged: Signal 5.37.4
 
 ## [v5.34.9-2]
 
@@ -306,8 +307,9 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
-[v5.36.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.36.3-1...HEAD
-[v5.34.9-2]: https://github.com/mollyim/mollyim-android/compare/v5.34.9-1...v5.36.3-1
+[Unreleased]: https://github.com/mollyim/mollyim-android/compare/v5.37.4-1...HEAD
+[v5.37.4-1]: https://github.com/mollyim/mollyim-android/compare/v5.34.9-2...v5.37.4-1
+[v5.34.9-2]: https://github.com/mollyim/mollyim-android/compare/v5.34.9-1...v5.34.9-2
 [v5.34.9-1]: https://github.com/mollyim/mollyim-android/compare/v5.34.8-1...v5.34.9-1
 [v5.34.8-1]: https://github.com/mollyim/mollyim-android/compare/v5.32.15-1...v5.34.8-1
 [v5.32.15-1]: https://github.com/mollyim/mollyim-android/compare/v5.31.6-1...v5.32.15-1
