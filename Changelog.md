@@ -10,6 +10,10 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.40.4-1]
+
+- Merged: Signal 5.40.4
+
 ## [v5.39.3-1]
 
 - Fixed: biometric lock bypass on Samsung devices with fingerprint and face recognition ([#110])
@@ -312,6 +316,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v5.40.4-1]: https://github.com/mollyim/mollyim-android/compare/v5.39.3-1...v5.40.4-1
 [v5.39.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.37.4-1...v5.39.3-1
 [v5.37.4-1]: https://github.com/mollyim/mollyim-android/compare/v5.34.9-2...v5.37.4-1
 [v5.34.9-2]: https://github.com/mollyim/mollyim-android/compare/v5.34.9-1...v5.34.9-2
