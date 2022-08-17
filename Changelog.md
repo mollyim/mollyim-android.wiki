@@ -10,6 +10,12 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.44.5-1]
+
+- Changed: disable telecom integration in all devices
+- Fixed: thread safety in encrypted preferences ([#116])
+- Merged: Signal 5.44.5
+
 ## [v5.44.3-1]
 
 - Fixed: low-contrast in some UI elements
@@ -331,6 +337,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v5.44.5-1]: https://github.com/mollyim/mollyim-android/compare/v5.42.3-2...v5.44.5-1
 [v5.44.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.42.8-2...v5.44.3-1
 [v5.42.8-2]: https://github.com/mollyim/mollyim-android/compare/v5.42.8-1...v5.42.8-2
 [v5.42.8-1]: https://github.com/mollyim/mollyim-android/compare/v5.40.4-1...v5.42.8-1
@@ -381,6 +388,7 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [signalapp/Signal-Android#11569]: https://github.com/signalapp/Signal-Android/issues/11569
+[#116]: https://github.com/mollyim/mollyim-android/issues/116
 [#110]: https://github.com/mollyim/mollyim-android/issues/110
 [#104]: https://github.com/mollyim/mollyim-android/pull/104
 [#70]: https://github.com/mollyim/mollyim-android/issues/70
