@@ -10,6 +10,12 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v5.48.3-1]
+
+- Changed: save debuglog to disk instead of submitting when app is locked
+- Fixed: themed monochrome icon
+- Merged: Signal 5.48.3
+
 ## [v5.44.5-1]
 
 - Changed: disable telecom integration in all devices
@@ -337,6 +343,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v5.48.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.44.5-2...v5.48.3-1
 [v5.44.5-1]: https://github.com/mollyim/mollyim-android/compare/v5.42.3-2...v5.44.5-1
 [v5.44.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.42.8-2...v5.44.3-1
 [v5.42.8-2]: https://github.com/mollyim/mollyim-android/compare/v5.42.8-1...v5.42.8-2
