@@ -12,10 +12,10 @@ All notable changes to Signal will be documented in this file.
 
 ## [v5.51.7-1]
 
+- Removed: SMS exporter service
 - Fixed: revoked Google Maps API key
 - Fixed: compatibility with system-wide HTTP proxy config
 - Fixed: display of lock timeout setting
-- Removed: SMS exporter service
 - Merged: Signal 5.51.7
 
 ## [v5.50.4-1]
