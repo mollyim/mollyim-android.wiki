@@ -10,13 +10,14 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [v5.51.7-1]
+## [v5.52.5-1]
 
 - Removed: SMS exporter service
 - Fixed: revoked Google Maps API key
 - Fixed: compatibility with system-wide HTTP proxy config
+- Fixed: message retrieval after proxy connection failure
 - Fixed: display of lock timeout setting
-- Merged: Signal 5.51.7
+- Merged: Signal 5.52.5
 
 ## [v5.50.4-1]
 
@@ -356,7 +357,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
-[v5.51.7-1]: https://github.com/mollyim/mollyim-android/compare/v5.50.4-1...v5.51.7-1
+[v5.52.5-1]: https://github.com/mollyim/mollyim-android/compare/v5.50.4-1...v5.52.5-1
 [v5.50.4-1]: https://github.com/mollyim/mollyim-android/compare/v5.48.3-1...v5.50.4-1
 [v5.48.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.44.5-1...v5.48.3-1
 [v5.44.5-1]: https://github.com/mollyim/mollyim-android/compare/v5.42.3-2...v5.44.5-1
