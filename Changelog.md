@@ -13,7 +13,7 @@ All notable changes to Signal will be documented in this file.
 ## [v5.52.5-1]
 
 - Removed: SMS exporter service
-- Fixed: revoked Google Maps API key
+- Fixed: revoked Google Maps API key ([#132])
 - Fixed: compatibility with system-wide HTTP proxy config
 - Fixed: message retrieval after proxy connection failure
 - Fixed: display of lock timeout setting
@@ -411,6 +411,7 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [signalapp/Signal-Android#11569]: https://github.com/signalapp/Signal-Android/issues/11569
+[#132]: https://github.com/mollyim/mollyim-android/issues/132
 [#116]: https://github.com/mollyim/mollyim-android/issues/116
 [#110]: https://github.com/mollyim/mollyim-android/issues/110
 [#104]: https://github.com/mollyim/mollyim-android/pull/104
