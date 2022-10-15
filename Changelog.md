@@ -12,13 +12,13 @@ All notable changes to Signal will be documented in this file.
 
 ## [v5.52.5-2]
 
-- Fixed: location sharing
+- Fixed: location sharing ([#132])
 - Fixed: wrong app name on Android 13 after update
 
 ## [v5.52.5-1]
 
 - Removed: SMS exporter service
-- Fixed: revoked Google Maps API key ([#132])
+- Fixed: revoked Google Maps API key
 - Fixed: compatibility with system-wide HTTP proxy config
 - Fixed: message retrieval after proxy connection failure
 - Fixed: display of lock timeout setting
