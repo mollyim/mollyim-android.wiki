@@ -10,9 +10,14 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v6.3.6-1]
+
+- Fixed: block unknown senders when receiving stories
+- Merged: Signal 6.3.6
+
 ## [v6.2.3-1]
 
-- Changed: Stories is opt-in for fresh installs
+- Changed: stories is opt-in for fresh installs
 - Merged: Signal 6.2.3
 
 ## [v5.52.5-2]
@@ -366,6 +371,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.3.6-1]: https://github.com/mollyim/mollyim-android/compare/v6.2.3-1...v6.3.6-1
 [v6.2.3-1]: https://github.com/mollyim/mollyim-android/compare/v5.52.5-2...v6.2.3-1
 [v5.52.5-2]: https://github.com/mollyim/mollyim-android/compare/v5.52.5-1...v5.52.5-2
 [v5.52.5-1]: https://github.com/mollyim/mollyim-android/compare/v5.50.4-1...v5.52.5-1
