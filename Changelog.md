@@ -12,6 +12,8 @@ All notable changes to Signal will be documented in this file.
 
 ## [v6.6.3-1]
 
+- Added: build flavor without self-updater
+- Changed: friendly workflows for forks ([#158])
 - Merged: Signal 6.6.3
 
 ## [v6.3.6-1]
@@ -433,6 +435,7 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [signalapp/Signal-Android#11569]: https://github.com/signalapp/Signal-Android/issues/11569
+[#158]: https://github.com/mollyim/mollyim-android/pull/158
 [#132]: https://github.com/mollyim/mollyim-android/issues/132
 [#116]: https://github.com/mollyim/mollyim-android/issues/116
 [#110]: https://github.com/mollyim/mollyim-android/issues/110
