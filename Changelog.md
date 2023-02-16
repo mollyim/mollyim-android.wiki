@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v6.11.7-1]
+
+- Fixed: backups fail to complete when there are broken attachments ([#139])
+- Merged: Signal 6.11.7
+
 ## [v6.9.2-1]
 
 - Fixed: crash when connecting Bluetooth mic while app is locked
@@ -387,6 +392,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.11.7-1]: https://github.com/mollyim/mollyim-android/compare/v6.9.2-1...v6.11.7-1
 [v6.9.2-1]: https://github.com/mollyim/mollyim-android/compare/v6.8.3-1...v6.9.2-1
 [v6.8.3-1]: https://github.com/mollyim/mollyim-android/compare/v6.6.3-1...v6.8.3-1
 [v6.6.3-1]: https://github.com/mollyim/mollyim-android/compare/v6.3.6-1...v6.6.3-1
@@ -448,6 +454,7 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [signalapp/Signal-Android#11569]: https://github.com/signalapp/Signal-Android/issues/11569
 [#158]: https://github.com/mollyim/mollyim-android/pull/158
+[#139]: https://github.com/mollyim/mollyim-android/issues/139
 [#132]: https://github.com/mollyim/mollyim-android/issues/132
 [#116]: https://github.com/mollyim/mollyim-android/issues/116
 [#110]: https://github.com/mollyim/mollyim-android/issues/110
