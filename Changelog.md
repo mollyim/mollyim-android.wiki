@@ -10,9 +10,15 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v6.14.5-1]
+
+- Changed: increase passphrase lock timeout limit to 30 days
+- Fixed: backups fail to complete when there are broken attachments ([#139])
+- Fixed: low contrast for dark theme in registration screen
+- Merged: Signal 6.14.5
+
 ## [v6.11.7-1]
 
-- Fixed: backups fail to complete when there are broken attachments ([#139])
 - Merged: Signal 6.11.7
 
 ## [v6.9.2-1]
@@ -392,6 +398,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.14.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.11.7-1...v6.14.5-1
 [v6.11.7-1]: https://github.com/mollyim/mollyim-android/compare/v6.9.2-1...v6.11.7-1
 [v6.9.2-1]: https://github.com/mollyim/mollyim-android/compare/v6.8.3-1...v6.9.2-1
 [v6.8.3-1]: https://github.com/mollyim/mollyim-android/compare/v6.6.3-1...v6.8.3-1
