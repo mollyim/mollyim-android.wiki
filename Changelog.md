@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v6.14.5-2]
+
+- Fixed: message snippets view ([#175])
+- Fixed: occasional deadlock at app startup ([#174])
+
 ## [v6.14.5-1]
 
 - Changed: increase passphrase lock timeout limit to 30 days
@@ -398,6 +403,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.14.5-2]: https://github.com/mollyim/mollyim-android/compare/v6.14.5-1...v6.14.5-2
 [v6.14.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.11.7-1...v6.14.5-1
 [v6.11.7-1]: https://github.com/mollyim/mollyim-android/compare/v6.9.2-1...v6.11.7-1
 [v6.9.2-1]: https://github.com/mollyim/mollyim-android/compare/v6.8.3-1...v6.9.2-1
@@ -460,6 +466,8 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [signalapp/Signal-Android#11569]: https://github.com/signalapp/Signal-Android/issues/11569
+[#175]: https://github.com/mollyim/mollyim-android/issues/175
+[#174]: https://github.com/mollyim/mollyim-android/issues/174
 [#158]: https://github.com/mollyim/mollyim-android/pull/158
 [#139]: https://github.com/mollyim/mollyim-android/issues/139
 [#132]: https://github.com/mollyim/mollyim-android/issues/132
