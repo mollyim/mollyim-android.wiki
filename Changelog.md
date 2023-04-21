@@ -10,6 +10,14 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v6.18.4-1]
+
+- Added: OpenStreetMap location sharing to FOSS ([#179])
+- Added: disable cleartext HTTP traffic up to min supported API version ([#176])
+- Removed: support for Android 6.0 Marshmallow and below
+- Fixed: inability to view safety number for certain contacts ([#178])
+- Merged: Signal 6.18.4
+
 ## [v6.17.3-1]
 
 - Merged: Signal 6.17.3
@@ -407,6 +415,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.18.4-1]: https://github.com/mollyim/mollyim-android/compare/v6.17.3-1...v6.18.4-1
 [v6.17.3-1]: https://github.com/mollyim/mollyim-android/compare/v6.14.5-2...v6.17.3-1
 [v6.14.5-2]: https://github.com/mollyim/mollyim-android/compare/v6.14.5-1...v6.14.5-2
 [v6.14.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.11.7-1...v6.14.5-1
@@ -470,6 +479,9 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#179]: https://github.com/mollyim/mollyim-android/pull/179
+[#178]: https://github.com/mollyim/mollyim-android/issues/178
+[#176]: https://github.com/mollyim/mollyim-android/pull/176
 [signalapp/Signal-Android#11569]: https://github.com/signalapp/Signal-Android/issues/11569
 [#175]: https://github.com/mollyim/mollyim-android/issues/175
 [#174]: https://github.com/mollyim/mollyim-android/issues/174
