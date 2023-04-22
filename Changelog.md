@@ -15,7 +15,7 @@ All notable changes to Signal will be documented in this file.
 - Added: OpenStreetMap location sharing to FOSS ([#179])
 - Added: disable cleartext HTTP traffic up to min supported API version ([#176])
 - Removed: support for Android 6.0 Marshmallow and below
-- Fixed: inability to view safety number for certain contacts ([#178])
+- Fixed: inability to view safety number and phone numbers for certain contacts ([#178])
 - Merged: Signal 6.18.4
 
 ## [v6.17.3-1]
