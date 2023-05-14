@@ -12,7 +12,7 @@ All notable changes to Signal will be documented in this file.
 
 ## [v6.19.9-1]
 
-- Changed: always use Gmaps links for sharing location ([185])
+- Changed: always use Gmaps links for sharing location ([#185])
 - Fixed: language switcher in Accrescent build ([#188])
 - Merged: Signal 6.19.9
 
