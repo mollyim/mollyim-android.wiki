@@ -10,10 +10,10 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [v6.20.4-1]
+## [v6.20.5-1]
 
 - Fixed: cannot display sent photos and videos ([#190])
-- Merged: Signal 6.20.4
+- Merged: Signal 6.20.5
 
 ## [v6.19.9-1]
 
@@ -426,7 +426,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
-[v6.20.4-1]: https://github.com/mollyim/mollyim-android/compare/v6.19.9-1...v6.20.4-1
+[v6.20.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.19.9-1...v6.20.5-1
 [v6.19.9-1]: https://github.com/mollyim/mollyim-android/compare/v6.18.4-1...v6.19.9-1
 [v6.18.4-1]: https://github.com/mollyim/mollyim-android/compare/v6.17.3-1...v6.18.4-1
 [v6.17.3-1]: https://github.com/mollyim/mollyim-android/compare/v6.14.5-2...v6.17.3-1
