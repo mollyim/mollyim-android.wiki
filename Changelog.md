@@ -10,6 +10,12 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v6.24.4-1]
+
+- Fixed: no more crashes when starting the WebSocket foreground service
+- Fixed: expired OpenStreetMap SSL pinned certificate
+- Merged: Signal 6.24.4
+
 ## [v6.23.5-1]
 
 - Merged: Signal 6.23.5
@@ -430,6 +436,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.24.4-1]: https://github.com/mollyim/mollyim-android/compare/v6.23.5-1...v6.24.4-1
 [v6.23.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.20.5-1...v6.23.5-1
 [v6.20.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.19.9-1...v6.20.5-1
 [v6.19.9-1]: https://github.com/mollyim/mollyim-android/compare/v6.18.4-1...v6.19.9-1
