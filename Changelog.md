@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v6.25.5-1]
+
+- Fixed: unexpected lock after ending a call ([#198])
+- Merged: Signal 6.25.5
+
 ## [v6.24.4-1]
 
 - Fixed: no more crashes when starting the WebSocket foreground service
@@ -436,6 +441,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.25.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.24.4-1...v6.25.5-1
 [v6.24.4-1]: https://github.com/mollyim/mollyim-android/compare/v6.23.5-1...v6.24.4-1
 [v6.23.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.20.5-1...v6.23.5-1
 [v6.20.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.19.9-1...v6.20.5-1
@@ -504,6 +510,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#198]: https://github.com/mollyim/mollyim-android/issues/198
 [#190]: https://github.com/mollyim/mollyim-android/issues/190
 [#188]: https://github.com/mollyim/mollyim-android/pull/188
 [#185]: https://github.com/mollyim/mollyim-android/pull/185
