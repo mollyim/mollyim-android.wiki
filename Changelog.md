@@ -10,6 +10,13 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v6.31.2-1]
+
+- Added: allow registering as a linked device ([#157])
+- Fixed: unable to answer a call from the notification button
+- Fixed: keep pinned chats for both registered and unregistered contacts
+- Merged: Signal 6.31.2
+
 ## [v6.30.4-1]
 
 - Merged: Signal 6.30.4
@@ -445,6 +452,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.31.2-1]: https://github.com/mollyim/mollyim-android/compare/v6.30.4-1...v6.31.2-1
 [v6.30.4-1]: https://github.com/mollyim/mollyim-android/compare/v6.25.5-1...v6.30.4-1
 [v6.25.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.24.4-1...v6.25.5-1
 [v6.24.4-1]: https://github.com/mollyim/mollyim-android/compare/v6.23.5-1...v6.24.4-1
@@ -515,6 +523,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#157]: https://github.com/mollyim/mollyim-android/issues/157
 [#198]: https://github.com/mollyim/mollyim-android/issues/198
 [#190]: https://github.com/mollyim/mollyim-android/issues/190
 [#188]: https://github.com/mollyim/mollyim-android/pull/188
