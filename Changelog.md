@@ -10,6 +10,12 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+
+## [v6.31.2-2]
+
+- Fixed: potential IP leak when Orbot proxy address is pending
+- Changed: improve SMS code request rejection message
+
 ## [v6.31.2-1]
 
 - Added: allow registering as a linked device ([#157])
@@ -452,6 +458,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.31.2-2]: https://github.com/mollyim/mollyim-android/compare/v6.31.2-1...v6.31.2-2
 [v6.31.2-1]: https://github.com/mollyim/mollyim-android/compare/v6.30.4-1...v6.31.2-1
 [v6.30.4-1]: https://github.com/mollyim/mollyim-android/compare/v6.25.5-1...v6.30.4-1
 [v6.25.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.24.4-1...v6.25.5-1
