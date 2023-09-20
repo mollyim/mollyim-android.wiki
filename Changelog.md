@@ -13,8 +13,8 @@ All notable changes to Signal will be documented in this file.
 
 ## [v6.31.2-2]
 
-- Fixed: potential IP leak when Orbot proxy address is pending
 - Changed: improve SMS code request rejection message
+- Fixed: potential IP leak when Orbot proxy address is pending
 
 ## [v6.31.2-1]
 
