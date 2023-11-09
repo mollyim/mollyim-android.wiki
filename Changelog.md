@@ -10,6 +10,10 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v6.38.2-1]
+
+- Merged: Signal 6.38.2
+
 ## [v6.35.3-1]
 
 - Merged: Signal 6.35.3
@@ -465,6 +469,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.35.3-1]: https://github.com/mollyim/mollyim-android/compare/v6.35.3-1...v6.38.2-1
 [v6.35.3-1]: https://github.com/mollyim/mollyim-android/compare/v6.34.5-1...v6.35.3-1
 [v6.34.5-1]: https://github.com/mollyim/mollyim-android/compare/v6.31.2-2...v6.34.5-1
 [v6.31.2-2]: https://github.com/mollyim/mollyim-android/compare/v6.31.2-1...v6.31.2-2
