@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v6.40.4-1]
+
+- Added: may-have-messages notification when app is locked ([#238])
+- Merged: Signal 6.40.4
+
 ## [v6.39.2-1]
 
 - Merged: Signal 6.39.2
@@ -481,6 +486,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.40.4-1]: https://github.com/mollyim/mollyim-android/compare/v6.39.2-1...v6.40.4-1
 [v6.39.2-1]: https://github.com/mollyim/mollyim-android/compare/v6.39.1-2...v6.39.2-1
 [v6.39.1-2]: https://github.com/mollyim/mollyim-android/compare/v6.39.1-1...v6.39.1-2
 [v6.39.1-1]: https://github.com/mollyim/mollyim-android/compare/v6.38.2-1...v6.39.1-1
@@ -559,6 +565,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#238]: https://github.com/mollyim/mollyim-android/pull/238
 [#157]: https://github.com/mollyim/mollyim-android/issues/157
 [#198]: https://github.com/mollyim/mollyim-android/issues/198
 [#190]: https://github.com/mollyim/mollyim-android/issues/190
