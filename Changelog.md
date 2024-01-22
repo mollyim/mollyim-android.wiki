@@ -14,7 +14,7 @@ All notable changes to Signal will be documented in this file.
 
 - Changed: Close unidentified socket when app is in the background
 - Removed: Molly's implementation of contact deletion feature
-- Fixed: Android Auto support in FOSS version
+- Fixed: Android Auto support in FOSS version ([#263])
 - Merged: Signal 6.44.2
 
 ## [v6.41.3-2]
@@ -584,6 +584,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#263]: https://github.com/mollyim/mollyim-android/issues/263
 [#254]: https://github.com/mollyim/mollyim-android/issues/254
 [#238]: https://github.com/mollyim/mollyim-android/pull/238
 [#219]: https://github.com/mollyim/mollyim-android/issues/219
