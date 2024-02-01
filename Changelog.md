@@ -10,6 +10,13 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v6.45.2-1]
+
+- Fixed: linked device lose connection over time ([#259])
+- Fixed: consecutive crashes upon app restart
+- Fixed: no longer instantly locks when screen is off, respecting timeout settings
+- Merged: Signal 6.45.2
+
 ## [v6.44.3-1]
 
 - Fixed: missing Gmaps API key for location sharing
@@ -507,6 +514,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v6.45.2-1]: https://github.com/mollyim/mollyim-android/compare/v6.44.3-1...v6.45.2-1
 [v6.44.3-1]: https://github.com/mollyim/mollyim-android/compare/v6.44.2-1...v6.44.3-1
 [v6.44.2-1]: https://github.com/mollyim/mollyim-android/compare/v6.41.3-2...v6.44.2-1
 [v6.41.3-2]: https://github.com/mollyim/mollyim-android/compare/v6.41.3-1...v6.41.3-2
@@ -591,6 +599,7 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [#263]: https://github.com/mollyim/mollyim-android/issues/263
+[#259]: https://github.com/mollyim/mollyim-android/issues/259
 [#254]: https://github.com/mollyim/mollyim-android/issues/254
 [#238]: https://github.com/mollyim/mollyim-android/pull/238
 [#219]: https://github.com/mollyim/mollyim-android/issues/219
