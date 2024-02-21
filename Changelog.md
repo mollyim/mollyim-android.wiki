@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.0.1-1]
+
+- Fixed: app crashes after entering SMS code at registration
+- Merged: Signal 7.0.1
+
 ## [v7.0.0-1]
 
 - Fixed: disabling debug log crashes the app ([#280])
@@ -523,6 +528,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.0.1-1]: https://github.com/mollyim/mollyim-android/compare/v7.0.0-1...v7.0.1-1
 [v7.0.0-1]: https://github.com/mollyim/mollyim-android/compare/v6.47.4-1...v7.0.0-1
 [v6.47.4-1]: https://github.com/mollyim/mollyim-android/compare/v6.45.2-1...v6.47.4-1
 [v6.45.2-1]: https://github.com/mollyim/mollyim-android/compare/v6.44.3-1...v6.45.2-1
