@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.0.2-1]
+
+- Fixed: FCM push notifications for new users ([#291])
+- Merged: Signal 7.0.2
+
 ## [v7.0.1-1]
 
 - Fixed: app crashes after entering SMS code at registration
@@ -528,6 +533,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.0.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.0.1-1...v7.0.2-1
 [v7.0.1-1]: https://github.com/mollyim/mollyim-android/compare/v7.0.0-1...v7.0.1-1
 [v7.0.0-1]: https://github.com/mollyim/mollyim-android/compare/v6.47.4-1...v7.0.0-1
 [v6.47.4-1]: https://github.com/mollyim/mollyim-android/compare/v6.45.2-1...v6.47.4-1
@@ -615,6 +621,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#291]: https://github.com/mollyim/mollyim-android/issues/291
 [#280]: https://github.com/mollyim/mollyim-android/issues/280
 [#263]: https://github.com/mollyim/mollyim-android/issues/263
 [#259]: https://github.com/mollyim/mollyim-android/issues/259
