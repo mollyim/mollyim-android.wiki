@@ -10,6 +10,13 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.4.2-1]
+
+- Removed: true black background dark theme ([#128])
+- Fixed: pinned chats syncing on linked devices ([#264]) ([#266]) 
+- Fixed: expired OpenStreetMap SSL pinned certificate
+- Merged: Signal 7.4.2
+
 ## [v7.1.3-1]
 
 - Merged: Signal 7.1.3
@@ -542,6 +549,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.4.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.1.3-1...v7.4.2-1
 [v7.1.3-1]: https://github.com/mollyim/mollyim-android/compare/v7.1.2-1...v7.1.3-1
 [v7.1.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.0.2-1...v7.1.2-1
 [v7.0.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.0.1-1...v7.0.2-1
@@ -634,6 +642,8 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [#291]: https://github.com/mollyim/mollyim-android/issues/291
 [#280]: https://github.com/mollyim/mollyim-android/issues/280
+[#266]: https://github.com/mollyim/mollyim-android/issues/266
+[#264]: https://github.com/mollyim/mollyim-android/issues/264
 [#263]: https://github.com/mollyim/mollyim-android/issues/263
 [#259]: https://github.com/mollyim/mollyim-android/issues/259
 [#254]: https://github.com/mollyim/mollyim-android/issues/254
@@ -653,6 +663,7 @@ All notable changes to Signal will be documented in this file.
 [#158]: https://github.com/mollyim/mollyim-android/pull/158
 [#139]: https://github.com/mollyim/mollyim-android/issues/139
 [#132]: https://github.com/mollyim/mollyim-android/issues/132
+[#128]: https://github.com/mollyim/mollyim-android/issues/128
 [#116]: https://github.com/mollyim/mollyim-android/issues/116
 [#110]: https://github.com/mollyim/mollyim-android/issues/110
 [#104]: https://github.com/mollyim/mollyim-android/pull/104
