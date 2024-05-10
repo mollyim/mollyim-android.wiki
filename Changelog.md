@@ -13,7 +13,7 @@ All notable changes to Signal will be documented in this file.
 ## [v7.6.2-1]
 
 - Changed: allow backups regardless of registration state ([#304])
-- Removed: support for Android 7.x Nougat
+- Removed: support for Android 7.x Nougat ([#108])
 - Fixed: increased timeout for registration as linked device ([#258])
 - Fixed: crashes during contact sync from Signal iOS ([#306])
 - Merged: Signal 7.6.2
@@ -679,6 +679,7 @@ All notable changes to Signal will be documented in this file.
 [#128]: https://github.com/mollyim/mollyim-android/issues/128
 [#116]: https://github.com/mollyim/mollyim-android/issues/116
 [#110]: https://github.com/mollyim/mollyim-android/issues/110
+[#108]: https://github.com/mollyim/mollyim-android/issues/108
 [#104]: https://github.com/mollyim/mollyim-android/pull/104
 [#70]: https://github.com/mollyim/mollyim-android/issues/70
 [#69]: https://github.com/mollyim/mollyim-android/issues/69
