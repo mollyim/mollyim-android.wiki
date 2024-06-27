@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.8.1-2]
+
+- Changed: screen lock timeout extended to 7 seconds
+- Merged: applied multiple bug fixes from Signal 7.10.1
+
 ## [v7.8.1-1]
 
 - Changed: include both OSM and Google Maps links when sharing location ([#203])
@@ -567,6 +572,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.8.1-2]: https://github.com/mollyim/mollyim-android/compare/v7.8.1-1...v7.8.1-2
 [v7.8.1-1]: https://github.com/mollyim/mollyim-android/compare/v7.6.2-2...v7.8.1-1
 [v7.6.2-2]: https://github.com/mollyim/mollyim-android/compare/v7.6.2-1...v7.6.2-2
 [v7.6.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.4.2-1...v7.6.2-1
