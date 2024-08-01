@@ -12,6 +12,8 @@ All notable changes to Signal will be documented in this file.
 
 ## [v7.12.3-1]
 
+- Changed: in-app updater settings are now on their own screen
+- Fixed: registering as linked device with Signal 7.11.x ([#351])
 - Merged: Signal 7.12.3
 
 ## [v7.8.1-2]
@@ -672,6 +674,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#351]: https://github.com/mollyim/mollyim-android/issues/351
 [#306]: https://github.com/mollyim/mollyim-android/issues/306
 [#304]: https://github.com/mollyim/mollyim-android/issues/304
 [#291]: https://github.com/mollyim/mollyim-android/issues/291
