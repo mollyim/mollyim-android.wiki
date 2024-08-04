@@ -13,7 +13,7 @@ All notable changes to Signal will be documented in this file.
 ## [v7.12.3-3]
 
 - Changed: in-app updater settings are now on their own screen
-- Fixed: registering as linked device with Signal 7.11.x ([#351])
+- Fixed: register as a linked device since Signal 7.11 ([#351])
 - Merged: Signal 7.12.3
 
 ## [v7.8.1-2]
