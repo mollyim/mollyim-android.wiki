@@ -10,7 +10,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [v7.12.3-2]
+## [v7.12.3-3]
 
 - Changed: in-app updater settings are now on their own screen
 - Fixed: registering as linked device with Signal 7.11.x ([#351])
