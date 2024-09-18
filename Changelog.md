@@ -10,6 +10,16 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.17.4-1]
+
+- Changed: cloning the git repository is now optional for building the app
+- Changed: screen lock timeout set to 5 seconds
+- Fixed: issue preventing registration as a linked device ([#364])
+- Fixed: updated device linking help texts ([#361])
+- Fixed: re-added "Link without scanning" option for device linking ([#360])
+- Fixed: group calls through proxy
+- Merged: Signal 7.17.4
+
 ## [v7.13.4-1]
 
 - Merged: Signal 7.13.4
@@ -582,6 +592,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.17.4-1]: https://github.com/mollyim/mollyim-android/compare/v7.13.4-1...v7.17.4-1
 [v7.13.4-1]: https://github.com/mollyim/mollyim-android/compare/v7.12.3-3...v7.13.4-1
 [v7.12.3-3]: https://github.com/mollyim/mollyim-android/compare/v7.8.1-2...v7.12.3-3
 [v7.8.1-2]: https://github.com/mollyim/mollyim-android/compare/v7.8.1-1...v7.8.1-2
@@ -679,6 +690,9 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#364]: https://github.com/mollyim/mollyim-android/issues/364
+[#361]: https://github.com/mollyim/mollyim-android/issues/361
+[#360]: https://github.com/mollyim/mollyim-android/issues/360
 [#351]: https://github.com/mollyim/mollyim-android/issues/351
 [#306]: https://github.com/mollyim/mollyim-android/issues/306
 [#304]: https://github.com/mollyim/mollyim-android/issues/304
