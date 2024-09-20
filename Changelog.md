@@ -12,7 +12,7 @@ All notable changes to Signal will be documented in this file.
 
 ## [v7.17.5-1]
 
-- Fixed: scheduled task may repeatedly crash the app while is locked
+- Fixed: scheduled task may repeatedly crash the app when is locked
 - Merged: Signal 7.17.5
 
 ## [v7.17.4-1]
