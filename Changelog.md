@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.18.2-1]
+
+- Fixed: allow use of device credentials for screen lock when biometric hardware is unavailable
+- Merged: Signal 7.18.2
+
 ## [v7.17.5-1]
 
 - Fixed: scheduled task may repeatedly crash the app when is locked
@@ -597,6 +602,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.18.2.1]: https://github.com/mollyim/mollyim-android/compare/v7.17.5-1...v7.18.2-1
 [v7.17.5-1]: https://github.com/mollyim/mollyim-android/compare/v7.17.4-1...v7.17.5-1
 [v7.17.4-1]: https://github.com/mollyim/mollyim-android/compare/v7.13.4-1...v7.17.4-1
 [v7.13.4-1]: https://github.com/mollyim/mollyim-android/compare/v7.12.3-3...v7.13.4-1
