@@ -13,6 +13,7 @@ All notable changes to Signal will be documented in this file.
 ## [v7.18.2-1]
 
 - Fixed: allow use of device credentials for screen lock when biometric hardware is unavailable
+- Fixed: crash in VoiceNotePlaybackService
 - Merged: Signal 7.18.2
 
 ## [v7.17.5-1]
