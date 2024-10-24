@@ -10,12 +10,13 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [v7.21.5-1]
+## [v7.21.5-2]
 
 - Added: option to select FCM or WebSocket as push service in notification settings
 - Changed: automatically fallback to WebSocket if FCM fails
 - Fixed: remove Play Services warning in FOSS build ([#379])
 - Fixed: resolved multiple ANR crashes
+- Fixed: crash in in-app updater due to missing permission
 - Merged: Signal 7.21.5
 
 ## [v7.18.2-1]
@@ -611,7 +612,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
-[v7.21.5-1]: https://github.com/mollyim/mollyim-android/compare/v7.18.2-1...v7.21.5-1
+[v7.21.5-2]: https://github.com/mollyim/mollyim-android/compare/v7.18.2-1...v7.21.5-2
 [v7.18.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.17.5-1...v7.18.2-1
 [v7.17.5-1]: https://github.com/mollyim/mollyim-android/compare/v7.17.4-1...v7.17.5-1
 [v7.17.4-1]: https://github.com/mollyim/mollyim-android/compare/v7.13.4-1...v7.17.4-1
