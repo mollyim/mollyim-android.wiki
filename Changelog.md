@@ -12,9 +12,10 @@ All notable changes to Signal will be documented in this file.
 
 ## [v7.21.5-1]
 
-- Added: option to select FCM or WebSocket in notification settings
+- Added: option to select FCM or WebSocket as push service in notification settings
+- Changed: automatically fallback to WebSocket if FCM fails
 - Fixed: remove Play Services warning in FOSS build ([#379])
-- Fixed: multiple ANR crashes
+- Fixed: resolved multiple ANR crashes
 - Merged: Signal 7.21.5
 
 ## [v7.18.2-1]
