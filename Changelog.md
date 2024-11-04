@@ -10,9 +10,17 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.22.2-1]
+
+- Added: allow selection of notification service on linked devices
+- Deprecated: option to hide the calls icon on the navigation bar
+- Fixed: APK updater not installing updates from notification
+- Fixed: ANR crash when using Orbot
+- Merged: Signal 7.22.2
+
 ## [v7.21.5-2]
 
-- Fixed: crash in in-app updater due to missing permission
+- Fixed: crash in APK updater due to missing permission
 
 ## [v7.21.5-1]
 
@@ -615,6 +623,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.22.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.21.5-2...v7.22.2-1
 [v7.21.5-2]: https://github.com/mollyim/mollyim-android/compare/v7.21.5-1...v7.21.5-2
 [v7.21.5-1]: https://github.com/mollyim/mollyim-android/compare/v7.18.2-1...v7.21.5-1
 [v7.18.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.17.5-1...v7.18.2-1
