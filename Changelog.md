@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.26.1-1]
+
+- Added: UnifiedPush support ([#368])
+- Merged: Signal 7.26.1
+
 ## [v7.22.2-1]
 
 - Added: allow selection of notification service on linked devices
@@ -623,6 +628,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.26.1-1]: https://github.com/mollyim/mollyim-android/compare/v7.22.2-1...v7.26.1-1
 [v7.22.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.21.5-2...v7.22.2-1
 [v7.21.5-2]: https://github.com/mollyim/mollyim-android/compare/v7.21.5-1...v7.21.5-2
 [v7.21.5-1]: https://github.com/mollyim/mollyim-android/compare/v7.18.2-1...v7.21.5-1
@@ -727,6 +733,7 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [#379]: https://github.com/mollyim/mollyim-android/issues/379
+[#368]: https://github.com/mollyim/mollyim-android/pull/368
 [#364]: https://github.com/mollyim/mollyim-android/issues/364
 [#361]: https://github.com/mollyim/mollyim-android/issues/361
 [#360]: https://github.com/mollyim/mollyim-android/issues/360
