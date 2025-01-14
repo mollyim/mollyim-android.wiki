@@ -13,6 +13,7 @@ All notable changes to Signal will be documented in this file.
 ## [v7.29.3-1]
 
 - Fixed: linked-device compatibility with SSRE2
+- Fixed: expired OpenStreetMap SSL pinned certificate
 - Merged: Signal 7.29.3
 
 ## [v7.28.4-1]
