@@ -12,7 +12,7 @@ All notable changes to Signal will be documented in this file.
 
 ## [v7.29.4-1]
 
-- Fixed: linked-device creation issue during UnifiedPush setup ([#424]).
+- Fixed: linked-device creation issue during UnifiedPush setup ([#424])
 - Merged: Signal 7.29.4
 
 ## [v7.29.3-1]
