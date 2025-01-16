@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.29.4-1]
+
+- Fixed: linked-device creation issue during UnifiedPush setup ([#424]).
+- Merged: Signal 7.29.4
+
 ## [v7.29.3-1]
 
 - Fixed: linked-device compatibility with SSRE2
@@ -639,6 +644,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.29.4-1]: https://github.com/mollyim/mollyim-android/compare/v7.29.3-1...v7.29.4-1
 [v7.29.3-1]: https://github.com/mollyim/mollyim-android/compare/v7.28.4-1...v7.29.3-1
 [v7.28.4-1]: https://github.com/mollyim/mollyim-android/compare/v7.26.1-1...v7.28.4-1
 [v7.26.1-1]: https://github.com/mollyim/mollyim-android/compare/v7.22.2-1...v7.26.1-1
@@ -745,6 +751,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#424]: https://github.com/mollyim/mollyim-android/issues/424
 [#418]: https://github.com/mollyim/mollyim-android/pull/418
 [#379]: https://github.com/mollyim/mollyim-android/issues/379
 [#368]: https://github.com/mollyim/mollyim-android/pull/368
