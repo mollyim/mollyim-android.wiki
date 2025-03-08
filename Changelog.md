@@ -10,6 +10,12 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.36.2-1]
+
+- Changed: new palette and launcher icons
+- Fixed: app does not restart automatically after package update ([#421])
+- Merged: Signal 7.36.6
+
 ## [v7.33.2-1]
 
 - Merged: Signal 7.33.2
@@ -652,6 +658,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.36.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.33.2-1...v7.36.2-1
 [v7.33.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.32.2-1...v7.33.2-1
 [v7.32.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.29.4-1...v7.32.2-1
 [v7.29.4-1]: https://github.com/mollyim/mollyim-android/compare/v7.29.3-1...v7.29.4-1
@@ -762,6 +769,7 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [#424]: https://github.com/mollyim/mollyim-android/issues/424
+[#421]: https://github.com/mollyim/mollyim-android/issues/421
 [#418]: https://github.com/mollyim/mollyim-android/pull/418
 [#379]: https://github.com/mollyim/mollyim-android/issues/379
 [#368]: https://github.com/mollyim/mollyim-android/pull/368
