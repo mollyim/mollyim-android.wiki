@@ -14,7 +14,7 @@ All notable changes to Signal will be documented in this file.
 
 - Changed: new palette, logo, and launcher icons
 - Fixed: app does not restart automatically after package update ([#421])
-- Merged: Signal 7.36.6
+- Merged: Signal 7.36.2
 
 ## [v7.33.2-1]
 
