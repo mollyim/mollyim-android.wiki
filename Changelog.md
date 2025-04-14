@@ -10,6 +10,13 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.39.4-1]
+
+- Added: Material You dynamic colors ([#463])
+- Fixed: crash on Signal when opening settings after restoring backup from Molly ([#465])
+- Fixed: intermittent message and notification delays when using VPN ([#468])
+- Merged: Signal 7.39.4
+
 ## [v7.36.2-1]
 
 - Changed: new palette, logo, and launcher icons
@@ -658,6 +665,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.39.4-1]: https://github.com/mollyim/mollyim-android/compare/v7.36.2-1...v7.39.4-1
 [v7.36.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.33.2-1...v7.36.2-1
 [v7.33.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.32.2-1...v7.33.2-1
 [v7.32.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.29.4-1...v7.32.2-1
@@ -768,6 +776,9 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#468]: https://github.com/mollyim/mollyim-android/issues/468
+[#465]: https://github.com/mollyim/mollyim-android/issues/465
+[#463]: https://github.com/mollyim/mollyim-android/pull/463
 [#424]: https://github.com/mollyim/mollyim-android/issues/424
 [#421]: https://github.com/mollyim/mollyim-android/issues/421
 [#418]: https://github.com/mollyim/mollyim-android/pull/418
