@@ -12,9 +12,11 @@ All notable changes to Signal will be documented in this file.
 
 ## [v7.39.4-1]
 
-- Added: Material You dynamic colors ([#463])
-- Fixed: crash on Signal when opening settings after restoring backup from Molly ([#465])
-- Fixed: intermittent message and notification delays when using VPN ([#468])
+- Added: support for Material You dynamic colors ([#463])
+- Changed: improved accessibility in dark theme ([#462])
+- Fixed: crash when opening settings on Signal after restoring a Molly backup ([#465])
+- Fixed: intermittent delays in messages and notifications when using a VPN ([#468])
+- Fixed: battery-draining sync loop between linked devices
 - Merged: Signal 7.39.4
 
 ## [v7.36.2-1]
@@ -779,6 +781,7 @@ All notable changes to Signal will be documented in this file.
 [#468]: https://github.com/mollyim/mollyim-android/issues/468
 [#465]: https://github.com/mollyim/mollyim-android/issues/465
 [#463]: https://github.com/mollyim/mollyim-android/pull/463
+[#462]: https://github.com/mollyim/mollyim-android/pull/462
 [#424]: https://github.com/mollyim/mollyim-android/issues/424
 [#421]: https://github.com/mollyim/mollyim-android/issues/421
 [#418]: https://github.com/mollyim/mollyim-android/pull/418
