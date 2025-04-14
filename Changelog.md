@@ -14,6 +14,7 @@ All notable changes to Signal will be documented in this file.
 
 - Added: support for Material You dynamic colors ([#463])
 - Changed: improved accessibility in dark theme ([#462])
+- Removed: support for Android 8.0 (API 26)
 - Fixed: crash when opening settings on Signal after restoring a Molly backup ([#465])
 - Fixed: intermittent delays in messages and notifications when using a VPN ([#468])
 - Fixed: battery-draining sync loop between linked devices
