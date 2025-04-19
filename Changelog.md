@@ -12,7 +12,7 @@ All notable changes to Signal will be documented in this file.
 
 ## [v7.39.5-1]
 
-- Fixed: black screen when viewing stories
+- Fixed: black screen when viewing stories ([#482])
 - Fixed: dynamic colors not applied to sticker search menu ([#481])
 - Fixed: crash when sharing location via Google Maps ([#480])
 - Fixed: message timestamps not respecting system 24-hour format ([#381])
@@ -789,7 +789,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
-
+[#482]: https://github.com/mollyim/mollyim-android/issues/482
 [#481]: https://github.com/mollyim/mollyim-android/issues/481
 [#480]: https://github.com/mollyim/mollyim-android/issues/480
 [#468]: https://github.com/mollyim/mollyim-android/issues/468
