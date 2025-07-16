@@ -10,6 +10,12 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.49.1-1]
+
+- Fixed: passphrase lock activating before system keyguard ([#515])
+- Fixed: consistent dynamic colors on Android 12 & 13 despite partial Material You support ([#532])
+- Merged: Signal 7.49.1
+
 ## [v7.44.2-1]
 
 - Merged: Signal 7.44.2
@@ -689,6 +695,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.49.1-1]: https://github.com/mollyim/mollyim-android/compare/v7.44.2-1...v7.49.1-1
 [v7.44.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.42.1-2...v7.44.2-1
 [v7.42.1-2]: https://github.com/mollyim/mollyim-android/compare/v7.39.5-2...v7.42.1-2
 [v7.39.5-2]: https://github.com/mollyim/mollyim-android/compare/v7.39.5-1...v7.39.5-2
@@ -804,6 +811,8 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#532]: https://github.com/mollyim/mollyim-android/issues/532
+[#515]: https://github.com/mollyim/mollyim-android/issues/515
 [#486]: https://github.com/mollyim/mollyim-android/issues/486
 [#482]: https://github.com/mollyim/mollyim-android/issues/482
 [#481]: https://github.com/mollyim/mollyim-android/issues/481
