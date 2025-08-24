@@ -12,6 +12,7 @@ All notable changes to Signal will be documented in this file.
 
 ## [v7.53.4-1]
 
+- Changed: registering as a linked device now uses the upstream implementation
 - Merged: Signal 7.53.4
 
 ## [v7.49.1-1]
