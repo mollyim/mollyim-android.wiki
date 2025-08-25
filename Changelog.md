@@ -13,6 +13,7 @@ All notable changes to Signal will be documented in this file.
 ## [v7.53.4-1]
 
 - Changed: registering as a linked device now uses the upstream implementation
+- Changed: disable Google Safe Browsing in WebViews ([#550])
 - Fixed: crashes when syncing via storage service ([#558]) ([#562]) ([#563])
 - Merged: Signal 7.53.4
 
@@ -821,6 +822,7 @@ All notable changes to Signal will be documented in this file.
 [#563]: https://github.com/mollyim/mollyim-android/issues/563
 [#562]: https://github.com/mollyim/mollyim-android/issues/562
 [#558]: https://github.com/mollyim/mollyim-android/issues/558
+[#550]: https://github.com/mollyim/mollyim-android/pull/550
 [#532]: https://github.com/mollyim/mollyim-android/issues/532
 [#515]: https://github.com/mollyim/mollyim-android/issues/515
 [#486]: https://github.com/mollyim/mollyim-android/issues/486
