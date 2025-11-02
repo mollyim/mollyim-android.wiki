@@ -10,6 +10,11 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.63.2-1]
+
+- Fixed: broken media access on Android 11–12 ([#604])
+- Merged: Signal 7.63.2
+
 ## [v7.61.3-1]
 
 - Merged: Signal 7.61.3
@@ -715,6 +720,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.63.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.61.3-1...v7.63.2-1
 [v7.61.3-1]: https://github.com/mollyim/mollyim-android/compare/v7.61.2-1...v7.61.3-1
 [v7.61.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.53.5-1...v7.61.2-1
 [v7.53.5-1]: https://github.com/mollyim/mollyim-android/compare/v7.53.4-1...v7.53.5-1
@@ -835,6 +841,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#604]: https://github.com/mollyim/mollyim-android/issues/604
 [#569]: https://github.com/mollyim/mollyim-android/issues/569
 [#563]: https://github.com/mollyim/mollyim-android/issues/563
 [#562]: https://github.com/mollyim/mollyim-android/issues/562
