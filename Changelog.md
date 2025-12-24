@@ -12,7 +12,10 @@ All notable changes to Signal will be documented in this file.
 
 ## [v7.68.5-1]
 
-- Changed: unify Molly and Molly-FOSS into a single FOSS app ([#640])
+- Added: license plugin to ensure open-source compliance of dependencies
+- Changed: replaced GMS runtime dependency with an internal implementation
+- Changed: location sharing now uses OpenStreetMap instead of Gmaps
+- Removed: separate GMS/FOSS build variant ([#640])
 - Merged: Signal 7.68.5
 
 ## [v7.66.5-1]
