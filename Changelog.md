@@ -13,7 +13,7 @@ All notable changes to Signal will be documented in this file.
 ## [v7.68.5-1]
 
 - Added: license plugin to ensure open-source compliance of dependencies
-- Changed: replaced GMS runtime dependency with an internal implementation
+- Changed: replaced GMS runtime dependency with an internal implementation ([#637])
 - Changed: location sharing now uses OpenStreetMap instead of Gmaps
 - Removed: separate GMS/FOSS build variant ([#640])
 - Merged: Signal 7.68.5
@@ -866,6 +866,7 @@ All notable changes to Signal will be documented in this file.
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
 [#640]: https://github.com/mollyim/mollyim-android/issues/640
+[#637]: https://github.com/mollyim/mollyim-android/issues/637
 [#604]: https://github.com/mollyim/mollyim-android/issues/604
 [#569]: https://github.com/mollyim/mollyim-android/issues/569
 [#563]: https://github.com/mollyim/mollyim-android/issues/563
