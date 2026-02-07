@@ -10,6 +10,16 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v7.72.2-1]
+
+- Changed: cap build lifespan to avoid Signal server incompatibility ([#677])
+- Fixed: network state detection and Internet connectivity ([#673])
+- Fixed: disable linked device edit/remove actions on non-primary devices ([#647])
+- Fixed: unregister UnifiedPush when switching back to FCM
+- Fixed: allow in-app screenshots when screen lock is enabled (Android 13+ only) ([#349])
+- Removed: call quality survey
+- Merged: Signal 7.72.2
+
 ## [v7.68.5-1]
 
 - Added: license plugin to ensure open-source compliance of dependencies
@@ -740,6 +750,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v7.72.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.68.5-1...v7.72.2-1
 [v7.68.5-1]: https://github.com/mollyim/mollyim-android/compare/v7.66.5-1...v7.68.5-1
 [v7.66.5-1]: https://github.com/mollyim/mollyim-android/compare/v7.66.4-1...v7.66.5-1
 [v7.66.4-1]: https://github.com/mollyim/mollyim-android/compare/v7.63.3-1...v7.66.4-1
@@ -865,6 +876,9 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#677]: https://github.com/mollyim/mollyim-android/issues/677
+[#673]: https://github.com/mollyim/mollyim-android/pull/673
+[#647]: https://github.com/mollyim/mollyim-android/issues/647
 [#640]: https://github.com/mollyim/mollyim-android/issues/640
 [#637]: https://github.com/mollyim/mollyim-android/issues/637
 [#604]: https://github.com/mollyim/mollyim-android/issues/604
@@ -893,6 +907,7 @@ All notable changes to Signal will be documented in this file.
 [#361]: https://github.com/mollyim/mollyim-android/issues/361
 [#360]: https://github.com/mollyim/mollyim-android/issues/360
 [#351]: https://github.com/mollyim/mollyim-android/issues/351
+[#349]: https://github.com/mollyim/mollyim-android/issues/349
 [#306]: https://github.com/mollyim/mollyim-android/issues/306
 [#304]: https://github.com/mollyim/mollyim-android/issues/304
 [#291]: https://github.com/mollyim/mollyim-android/issues/291
