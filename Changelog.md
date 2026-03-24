@@ -10,7 +10,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
-## [v8.2.2-2]
+## [v8.2.2-3]
 
 - Fixed: backup reminder megaphone schedule  ([#711])
 
@@ -760,7 +760,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
-[v8.2.2-2]: https://github.com/mollyim/mollyim-android/compare/v8.2.2-1...v8.2.2-2
+[v8.2.2-3]: https://github.com/mollyim/mollyim-android/compare/v8.2.2-1...v8.2.2-3
 [v8.2.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.72.2-1...v8.2.2-1
 [v7.72.2-1]: https://github.com/mollyim/mollyim-android/compare/v7.68.5-1...v7.72.2-1
 [v7.68.5-1]: https://github.com/mollyim/mollyim-android/compare/v7.66.5-1...v7.68.5-1
