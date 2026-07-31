@@ -10,6 +10,15 @@ All notable changes to Signal will be documented in this file.
 - Fixed: for any bug fixes
 - Merged: for code merged from upstream -->
 
+## [v8.19.2-4]
+
+- Fixed: DNS leak when SOCKS5 proxy is configured ([#799])
+
+## [v8.19.2-3]
+
+- Fixed: potential IP leak when Orbot proxy address is pending
+- Fixed: R8 non-determinism affecting reproducible builds ([#795])
+
 ## [v8.19.2-3]
 
 - Fixed: potential IP leak when Orbot proxy address is pending
@@ -787,6 +796,7 @@ All notable changes to Signal will be documented in this file.
 - Fixed: fix lock alarm in low-power idle mode ([7e0954d])
 - Merged: Signal 4.55.8
 
+[v8.19.2-4]: https://github.com/mollyim/mollyim-android/compare/v8.19.2-3...v8.19.2-4
 [v8.19.2-3]: https://github.com/mollyim/mollyim-android/compare/v8.19.2-2...v8.19.2-3
 [v8.19.2-2]: https://github.com/mollyim/mollyim-android/compare/v8.7.3-2...v8.19.2-2
 [v8.7.3-2]: https://github.com/mollyim/mollyim-android/compare/v8.7.3-1...v8.7.3-2
@@ -921,6 +931,7 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#799]: https://github.com/mollyim/mollyim-android/issues/799
 [#795]: https://github.com/mollyim/mollyim-android/issues/795
 [#739]: https://github.com/mollyim/mollyim-android/issues/739
 [#732]: https://github.com/mollyim/mollyim-android/issues/732
