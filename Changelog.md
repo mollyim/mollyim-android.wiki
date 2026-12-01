@@ -12,6 +12,9 @@ All notable changes to Signal will be documented in this file.
 
 ## [v8.37.3-1]
 
+- Added: quick reaction on incoming messages ([#726])
+- Fixed: restore button to link device from first screen ([#880])
+- Fixed: crash on WebView proxy override initialization ([#798])
 - Merged: Signal 8.37.3
 
 ## [v8.34.2-1]
@@ -941,10 +944,13 @@ All notable changes to Signal will be documented in this file.
 [v4.56.4-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-2...v4.56.4-1
 [v4.55.8-2]: https://github.com/mollyim/mollyim-android/compare/v4.55.8-1...v4.55.8-2
 [v4.55.8-1]: https://github.com/mollyim/mollyim-android/compare/v4.55.8...v4.55.8-1
+[#880]: https://github.com/mollyim/mollyim-android/pull/880
+[#798]: https://github.com/mollyim/mollyim-android/issues/798
 [#799]: https://github.com/mollyim/mollyim-android/issues/799
 [#795]: https://github.com/mollyim/mollyim-android/issues/795
 [#739]: https://github.com/mollyim/mollyim-android/issues/739
 [#732]: https://github.com/mollyim/mollyim-android/issues/732
+[#726]: https://github.com/mollyim/mollyim-android/pull/726
 [#711]: https://github.com/mollyim/mollyim-android/issues/711
 [#694]: https://github.com/mollyim/mollyim-android/issues/694
 [#677]: https://github.com/mollyim/mollyim-android/issues/677
