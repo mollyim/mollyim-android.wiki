@@ -36,11 +36,6 @@ All notable changes to Signal will be documented in this file.
 - Fixed: potential IP leak when Orbot proxy address is pending
 - Fixed: R8 non-determinism affecting reproducible builds ([#795])
 
-## [v8.19.2-3]
-
-- Fixed: potential IP leak when Orbot proxy address is pending
-- Fixed: R8 non-determinism affecting reproducible builds ([#795])
-
 ## [v8.19.2-2]
 
 - Merged: Signal 8.19.2
